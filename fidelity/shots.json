@@ -1,0 +1,20 @@
+{
+  "note": "Times are exact reference seconds, t = frame / 30. Gap-analysis frame fN is capture file N+1. Moves are the reference camera windows from the gap analysis; the scorer checks them against measured motion.",
+  "hardCuts": [990],
+  "shots": [
+    {"id": "S1", "f0": 0, "f1": 58, "moves": [{"f0": 1, "f1": 16, "peak": 10}]},
+    {"id": "S2", "f0": 59, "f1": 95, "moves": [{"f0": 59, "f1": 72, "peak": 65}]},
+    {"id": "S3", "f0": 96, "f1": 204, "moves": [{"f0": 96, "f1": 110, "peak": 105}]},
+    {"id": "S4", "f0": 205, "f1": 257, "moves": [{"f0": 205, "f1": 219, "peak": 206}, {"f0": 229, "f1": 234}]},
+    {"id": "S5", "f0": 258, "f1": 346, "moves": [{"f0": 258, "f1": 273}, {"f0": 276, "f1": 298}], "holds": [{"f0": 299, "f1": 346}]},
+    {"id": "S6", "f0": 347, "f1": 370, "moves": [{"f0": 347, "f1": 359, "peak": 353}]},
+    {"id": "S7", "f0": 371, "f1": 438, "moves": [{"f0": 371, "f1": 381}], "noHardCut": true},
+    {"id": "S8", "f0": 439, "f1": 483, "moves": [{"f0": 439, "f1": 449}, {"f0": 468, "f1": 477}]},
+    {"id": "S9", "f0": 484, "f1": 542, "moves": [{"f0": 484, "f1": 506, "peak": 488}]},
+    {"id": "S10", "f0": 543, "f1": 625, "moves": [{"f0": 543, "f1": 558, "peak": 558}]},
+    {"id": "S11", "f0": 626, "f1": 726, "moves": [{"f0": 626, "f1": 634, "peak": 629}, {"f0": 650, "f1": 675}, {"f0": 705, "f1": 721}]},
+    {"id": "S12", "f0": 727, "f1": 922, "moves": [{"f0": 727, "f1": 739, "peak": 736}], "holds": [{"f0": 740, "f1": 922}]},
+    {"id": "S13", "f0": 923, "f1": 989, "moves": [{"f0": 923, "f1": 936, "peak": 926}]},
+    {"id": "S14", "f0": 990, "f1": 1109, "moves": [{"f0": 990, "f1": 1006}]}
+  ]
+}

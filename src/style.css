@@ -1,0 +1,71 @@
+html, body { margin: 0; height: 100%; background: #0f1218; overflow: hidden; font-family: 'Fredoka', system-ui, sans-serif; }
+#fit { position: absolute; inset: 0 0 44px 0; display: flex; align-items: center; justify-content: center; }
+body.capture #fit { inset: 0; display: block; }
+body.capture #bar, body.capture #start { display: none; }
+#stage { position: relative; width: 720px; height: 900px; flex: none; overflow: hidden; background: #d4dfed; transform-origin: center center; user-select: none; }
+body.capture #stage { transform: none !important; }
+#gl { position: absolute; left: 0; top: 0; width: 720px; height: 900px; display: block; }
+#hud { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+#dyn { position: absolute; inset: 0; }
+.it { position: absolute; white-space: nowrap; line-height: 1; }
+#emos { position: absolute; inset: 0; }
+.emo { position: absolute; display: none; filter: drop-shadow(0 2px 3px rgba(40, 50, 90, 0.35)); }
+
+.hp { width: 70px; height: 10px; border-radius: 5px; background: #2b2b33; box-shadow: 0 0 0 1.5px rgba(20, 20, 26, 0.55); overflow: hidden; }
+.hp i { display: block; height: 100%; border-radius: 7px; background: linear-gradient(#ff5a4a, #e3161a); }
+
+.plus { display: flex; align-items: center; gap: 3px; }
+.plus .ic { width: 40px; height: 36px; }
+.plus b { font: 700 34px 'Fredoka', sans-serif; color: #2dff3a; -webkit-text-stroke: 1.2px #0b6a16; paint-order: stroke fill; text-shadow: 0 1px 0 #0b6a16; }
+.flylog .ic { width: 100%; height: 100%; filter: drop-shadow(0 1px 2px rgba(60, 40, 20, 0.4)); }
+
+.qqq { font: 400 72px 'Lilita One', 'Fredoka', sans-serif; color: #f01818; letter-spacing: 2px; -webkit-text-stroke: 5px #fff; paint-order: stroke fill; }
+.bang { font: 400 76px 'Lilita One', 'Fredoka', sans-serif; color: #f01818; -webkit-text-stroke: 4px #fff; paint-order: stroke fill; letter-spacing: 3px; font-style: italic; }
+.say { background: #fff; border: 1.5px solid #4a4a55; border-radius: 12px; padding: 5px 12px 7px; font: 700 14px 'Fredoka', sans-serif; color: #33333c; letter-spacing: 1px; box-shadow: 0 2px 3px rgba(40, 50, 90, 0.25); }
+.say.sm { padding: 3px 8px 5px; font-size: 11px; }
+.say.grawlix { position: relative; background: #f6f7f3; border: 2px solid #555a60; border-radius: 20px; padding: 12px 16px 14px; font: 700 30px/1 'Fredoka', sans-serif; color: #2c3138; letter-spacing: 1px; }
+.say.grawlix::after { content: ''; position: absolute; left: 36px; bottom: -13px; border: 8px solid transparent; border-top-color: #f6f7f3; }
+.upg { position: relative; width: 108px; height: 98px; border-radius: 18px; background: #fff; box-shadow: 0 0 0 3px #1c1c1c; display: flex; align-items: center; justify-content: center; }
+.upg .logs { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.upg .logs svg { width: 46px; height: 40px; margin: -6px 0; }
+.upg s { position: absolute; left: 50%; bottom: -16px; margin-left: -11px; border: 12px solid transparent; border-bottom: 0; }
+.upg i { position: absolute; right: 4px; top: -8px; width: 8px; height: 24px; background: #e02020; border-radius: 2px; transform: rotate(16deg); box-shadow: 0 0 0 1.5px #fff; }
+.upg.ok { background: #46e85a; }
+.upg.ok::after { border-top-color: #46e85a; }
+.upg.ok i { background: #fff; }
+
+.counter { position: absolute; left: 22px; width: 160px; height: 58px; }
+#wood { top: 57px; }
+#meat { top: 134px; }
+.counter .ic { position: absolute; left: -4px; top: 3px; width: 62px; height: 55px; filter: drop-shadow(0 1px 1px rgba(40, 50, 90, 0.3)); }
+.counter .pill { position: absolute; left: 36px; top: 11px; width: 117px; height: 41px; border-radius: 10px; background: rgba(154, 163, 174, 0.92); box-shadow: 0 0 0 2px #fafcfe, 0 3px 0 rgba(70, 80, 100, 0.18); }
+.counter .num { position: absolute; right: 9px; top: 0; line-height: 41px; font: 400 25px/41px 'Lilita One', 'Fredoka', sans-serif; color: #fff; letter-spacing: 0.5px; text-shadow: 0 2px 0 rgba(60, 66, 80, 0.75); }
+
+#gauge { position: absolute; left: 0; top: 0; width: 720px; height: 900px; }
+#gtext { font: 400 27px 'Lilita One', 'Fredoka', sans-serif; fill: #fff; letter-spacing: 0.5px; }
+#gunit { font: 600 9px 'Fredoka', sans-serif; fill: #fff; }
+
+#wm { position: absolute; width: 108px; }
+#wm img { width: 108px; display: block; filter: blur(0.35px); }
+
+#white { position: absolute; inset: 0; opacity: 0; }
+#frost { position: absolute; left: 0; top: 0; opacity: 0; }
+#end { position: absolute; inset: 0; }
+#lip { position: absolute; inset: 0; }
+#logo { position: absolute; left: 122px; top: 312px; width: 483px; height: 147px; }
+.ltr { position: absolute; opacity: 0; transform-origin: 50% 50%; will-change: transform; }
+#playfree { position: absolute; left: 140px; top: 483px; opacity: 0; }
+#search { position: absolute; left: 44px; top: 800px; width: 316px; height: 58px; opacity: 0; transform-origin: 50% 50%; }
+#search img { position: absolute; left: 0; top: 0; }
+#typed { position: absolute; left: 0; top: 10px; height: 36px; width: 0; overflow: hidden; }
+#typed img { top: -10px; }
+.badge { position: absolute; top: 809px; opacity: 0; }
+#b1 { left: 373px; }
+#b2 { left: 525px; }
+
+#start { position: absolute; inset: 0; margin: 0; border: 0; background: rgba(12, 16, 26, 0.45); color: #fff; font: 600 22px 'Fredoka', sans-serif; cursor: pointer; display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; }
+#start span { width: 92px; height: 92px; border-radius: 50%; background: rgba(255, 255, 255, 0.92); color: #1b2b55; font-size: 40px; display: flex; align-items: center; justify-content: center; padding-left: 8px; box-sizing: border-box; }
+#bar { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; display: flex; gap: 10px; align-items: center; padding: 0 14px; box-sizing: border-box; background: #171b24; color: #cfd6e6; font: 500 14px 'Fredoka', sans-serif; }
+#bar button { border: 0; background: #262c3a; color: #fff; border-radius: 6px; width: 34px; height: 28px; cursor: pointer; font-size: 14px; }
+#bar input { flex: 1; accent-color: #3d8bff; }
+#clock { width: 46px; text-align: right; font-variant-numeric: tabular-nums; }

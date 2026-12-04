@@ -1,0 +1,792 @@
+{
+  "source": "take of commit recorded by the caller",
+  "frames": 1110,
+  "stride": 1,
+  "ref_dir": "/tmp/ref/frames",
+  "ours_dir": "/workspace/out/frames",
+  "guardrail": {
+    "ssim_mean": 0.6167,
+    "ssim_min": 0.0519,
+    "rgb_distance_mean": 49.92,
+    "mad_mean": 25.95
+  },
+  "tier1": {
+    "ref_cuts_detected": [
+      990,
+      992
+    ],
+    "our_cuts_detected": [
+      372,
+      922,
+      931,
+      990
+    ],
+    "declared_hard_cuts": [
+      {
+        "frame": 990,
+        "ref_mad": 52.11,
+        "our_mad": 65.03
+      }
+    ],
+    "cam_move_start_err_frames": {
+      "median": 2.5,
+      "mean_abs": 4.29,
+      "max_abs": 17
+    },
+    "rhythm_lag_median": 1.0
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "f0": 0,
+      "f1": 58,
+      "ref_windows": [
+        [
+          1,
+          16
+        ]
+      ],
+      "our_windows": [
+        [
+          8,
+          25
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 1,
+            "f1": 16,
+            "peak": 10
+          },
+          "got": [
+            8,
+            25
+          ],
+          "err_start": 7,
+          "err_end": 9
+        }
+      ],
+      "rhythm_lag": 10,
+      "rhythm_r": 0.795,
+      "hold_motion": []
+    },
+    {
+      "id": "S2",
+      "f0": 59,
+      "f1": 95,
+      "ref_windows": [
+        [
+          62,
+          72
+        ]
+      ],
+      "our_windows": [
+        [
+          62,
+          71
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 59,
+            "f1": 72,
+            "peak": 65
+          },
+          "got": [
+            62,
+            71
+          ],
+          "err_start": 3,
+          "err_end": -1
+        }
+      ],
+      "rhythm_lag": 0,
+      "rhythm_r": 0.887,
+      "hold_motion": []
+    },
+    {
+      "id": "S3",
+      "f0": 96,
+      "f1": 204,
+      "ref_windows": [
+        [
+          96,
+          110
+        ],
+        [
+          132,
+          135
+        ]
+      ],
+      "our_windows": [
+        [
+          99,
+          110
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 96,
+            "f1": 110,
+            "peak": 105
+          },
+          "got": [
+            99,
+            110
+          ],
+          "err_start": 3,
+          "err_end": 0
+        }
+      ],
+      "rhythm_lag": 1,
+      "rhythm_r": 0.831,
+      "hold_motion": []
+    },
+    {
+      "id": "S4",
+      "f0": 205,
+      "f1": 257,
+      "ref_windows": [],
+      "our_windows": [
+        [
+          207,
+          215
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 205,
+            "f1": 219,
+            "peak": 206
+          },
+          "got": [
+            207,
+            215
+          ],
+          "err_start": 2,
+          "err_end": -4
+        },
+        {
+          "move": {
+            "f0": 229,
+            "f1": 234
+          },
+          "err_start": null,
+          "missing": true
+        }
+      ],
+      "rhythm_lag": 1,
+      "rhythm_r": 0.82,
+      "hold_motion": []
+    },
+    {
+      "id": "S5",
+      "f0": 258,
+      "f1": 346,
+      "ref_windows": [
+        [
+          260,
+          264
+        ],
+        [
+          292,
+          298
+        ]
+      ],
+      "our_windows": [
+        [
+          271,
+          273
+        ],
+        [
+          293,
+          299
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 258,
+            "f1": 273
+          },
+          "got": [
+            271,
+            273
+          ],
+          "err_start": 13,
+          "err_end": 0
+        },
+        {
+          "move": {
+            "f0": 276,
+            "f1": 298
+          },
+          "got": [
+            293,
+            299
+          ],
+          "err_start": 17,
+          "err_end": 1
+        }
+      ],
+      "rhythm_lag": 4,
+      "rhythm_r": 0.596,
+      "hold_motion": [
+        {
+          "f0": 299,
+          "f1": 346,
+          "mean_mad": 4.5,
+          "max_mad": 13.47
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "f0": 347,
+      "f1": 370,
+      "ref_windows": [
+        [
+          348,
+          353
+        ]
+      ],
+      "our_windows": [
+        [
+          349,
+          354
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 347,
+            "f1": 359,
+            "peak": 353
+          },
+          "got": [
+            349,
+            354
+          ],
+          "err_start": 2,
+          "err_end": -5
+        }
+      ],
+      "rhythm_lag": 1,
+      "rhythm_r": 0.875,
+      "hold_motion": []
+    },
+    {
+      "id": "S7",
+      "f0": 371,
+      "f1": 438,
+      "ref_windows": [
+        [
+          371,
+          381
+        ]
+      ],
+      "our_windows": [
+        [
+          378,
+          388
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 371,
+            "f1": 381
+          },
+          "got": [
+            378,
+            388
+          ],
+          "err_start": 7,
+          "err_end": 7
+        }
+      ],
+      "rhythm_lag": 9,
+      "rhythm_r": 0.797,
+      "hold_motion": []
+    },
+    {
+      "id": "S8",
+      "f0": 439,
+      "f1": 483,
+      "ref_windows": [],
+      "our_windows": [],
+      "move_err": [
+        {
+          "move": {
+            "f0": 439,
+            "f1": 449
+          },
+          "err_start": null,
+          "missing": true
+        },
+        {
+          "move": {
+            "f0": 468,
+            "f1": 477
+          },
+          "err_start": null,
+          "missing": true
+        }
+      ],
+      "rhythm_lag": 5,
+      "rhythm_r": 0.576,
+      "hold_motion": []
+    },
+    {
+      "id": "S9",
+      "f0": 484,
+      "f1": 542,
+      "ref_windows": [
+        [
+          484,
+          506
+        ]
+      ],
+      "our_windows": [
+        [
+          490,
+          505
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 484,
+            "f1": 506,
+            "peak": 488
+          },
+          "got": [
+            490,
+            505
+          ],
+          "err_start": 6,
+          "err_end": -1
+        }
+      ],
+      "rhythm_lag": 6,
+      "rhythm_r": 0.79,
+      "hold_motion": []
+    },
+    {
+      "id": "S10",
+      "f0": 543,
+      "f1": 625,
+      "ref_windows": [
+        [
+          545,
+          558
+        ]
+      ],
+      "our_windows": [
+        [
+          543,
+          556
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 543,
+            "f1": 558,
+            "peak": 558
+          },
+          "got": [
+            543,
+            556
+          ],
+          "err_start": 0,
+          "err_end": -2
+        }
+      ],
+      "rhythm_lag": -2,
+      "rhythm_r": 0.895,
+      "hold_motion": []
+    },
+    {
+      "id": "S11",
+      "f0": 626,
+      "f1": 726,
+      "ref_windows": [
+        [
+          626,
+          634
+        ],
+        [
+          669,
+          672
+        ]
+      ],
+      "our_windows": [
+        [
+          626,
+          633
+        ],
+        [
+          650,
+          656
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 626,
+            "f1": 634,
+            "peak": 629
+          },
+          "got": [
+            626,
+            633
+          ],
+          "err_start": 0,
+          "err_end": -1
+        },
+        {
+          "move": {
+            "f0": 650,
+            "f1": 675
+          },
+          "got": [
+            650,
+            656
+          ],
+          "err_start": 0,
+          "err_end": -19
+        },
+        {
+          "move": {
+            "f0": 705,
+            "f1": 721
+          },
+          "err_start": null,
+          "missing": true
+        }
+      ],
+      "rhythm_lag": -1,
+      "rhythm_r": 0.689,
+      "hold_motion": []
+    },
+    {
+      "id": "S12",
+      "f0": 727,
+      "f1": 922,
+      "ref_windows": [
+        [
+          727,
+          738
+        ]
+      ],
+      "our_windows": [
+        [
+          727,
+          744
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 727,
+            "f1": 739,
+            "peak": 736
+          },
+          "got": [
+            727,
+            744
+          ],
+          "err_start": 0,
+          "err_end": 5
+        }
+      ],
+      "rhythm_lag": 4,
+      "rhythm_r": 0.794,
+      "hold_motion": [
+        {
+          "f0": 740,
+          "f1": 922,
+          "mean_mad": 1.53,
+          "max_mad": 19.28
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "f0": 923,
+      "f1": 989,
+      "ref_windows": [
+        [
+          923,
+          929
+        ],
+        [
+          931,
+          935
+        ]
+      ],
+      "our_windows": [
+        [
+          923,
+          926
+        ],
+        [
+          931,
+          934
+        ]
+      ],
+      "move_err": [
+        {
+          "move": {
+            "f0": 923,
+            "f1": 936,
+            "peak": 926
+          },
+          "got": [
+            923,
+            926
+          ],
+          "err_start": 0,
+          "err_end": -10
+        }
+      ],
+      "rhythm_lag": -1,
+      "rhythm_r": 0.829,
+      "hold_motion": []
+    },
+    {
+      "id": "S14",
+      "f0": 990,
+      "f1": 1109,
+      "ref_windows": [
+        [
+          1020,
+          1024
+        ]
+      ],
+      "our_windows": [],
+      "move_err": [
+        {
+          "move": {
+            "f0": 990,
+            "f1": 1006
+          },
+          "err_start": null,
+          "missing": true
+        }
+      ],
+      "rhythm_lag": 0,
+      "rhythm_r": 0.852,
+      "hold_motion": []
+    }
+  ],
+  "ref_mad_top": [
+    {
+      "f": 990,
+      "mad": 52.11
+    },
+    {
+      "f": 349,
+      "mad": 28.99
+    },
+    {
+      "f": 926,
+      "mad": 27.24
+    },
+    {
+      "f": 992,
+      "mad": 26.07
+    },
+    {
+      "f": 371,
+      "mad": 25.76
+    },
+    {
+      "f": 65,
+      "mad": 25.47
+    },
+    {
+      "f": 381,
+      "mad": 25.44
+    },
+    {
+      "f": 353,
+      "mad": 25.02
+    },
+    {
+      "f": 629,
+      "mad": 24.96
+    },
+    {
+      "f": 105,
+      "mad": 24.77
+    },
+    {
+      "f": 68,
+      "mad": 24.54
+    },
+    {
+      "f": 102,
+      "mad": 24.51
+    },
+    {
+      "f": 925,
+      "mad": 23.49
+    },
+    {
+      "f": 350,
+      "mad": 23.09
+    },
+    {
+      "f": 377,
+      "mad": 22.89
+    },
+    {
+      "f": 108,
+      "mad": 22.84
+    },
+    {
+      "f": 374,
+      "mad": 22.61
+    },
+    {
+      "f": 632,
+      "mad": 22.47
+    },
+    {
+      "f": 62,
+      "mad": 22.32
+    },
+    {
+      "f": 656,
+      "mad": 21.69
+    },
+    {
+      "f": 99,
+      "mad": 21.03
+    },
+    {
+      "f": 351,
+      "mad": 21.03
+    },
+    {
+      "f": 923,
+      "mad": 20.96
+    },
+    {
+      "f": 626,
+      "mad": 20.95
+    },
+    {
+      "f": 924,
+      "mad": 20.77
+    }
+  ],
+  "our_mad_top": [
+    {
+      "f": 990,
+      "mad": 65.03
+    },
+    {
+      "f": 372,
+      "mad": 32.86
+    },
+    {
+      "f": 106,
+      "mad": 28.4
+    },
+    {
+      "f": 354,
+      "mad": 28.2
+    },
+    {
+      "f": 105,
+      "mad": 27.9
+    },
+    {
+      "f": 628,
+      "mad": 27.77
+    },
+    {
+      "f": 924,
+      "mad": 27.74
+    },
+    {
+      "f": 931,
+      "mad": 27.64
+    },
+    {
+      "f": 353,
+      "mad": 26.34
+    },
+    {
+      "f": 629,
+      "mad": 26.05
+    },
+    {
+      "f": 107,
+      "mad": 25.99
+    },
+    {
+      "f": 627,
+      "mad": 25.92
+    },
+    {
+      "f": 104,
+      "mad": 25.81
+    },
+    {
+      "f": 923,
+      "mad": 25.77
+    },
+    {
+      "f": 630,
+      "mad": 25.21
+    },
+    {
+      "f": 67,
+      "mad": 24.69
+    },
+    {
+      "f": 351,
+      "mad": 24.4
+    },
+    {
+      "f": 925,
+      "mad": 24.33
+    },
+    {
+      "f": 66,
+      "mad": 24.25
+    },
+    {
+      "f": 352,
+      "mad": 23.94
+    },
+    {
+      "f": 68,
+      "mad": 23.93
+    },
+    {
+      "f": 631,
+      "mad": 22.88
+    },
+    {
+      "f": 103,
+      "mad": 22.81
+    },
+    {
+      "f": 65,
+      "mad": 22.57
+    },
+    {
+      "f": 494,
+      "mad": 21.6
+    }
+  ]
+}

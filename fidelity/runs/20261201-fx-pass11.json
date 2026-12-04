@@ -1,0 +1,667 @@
+{
+  "effects": [
+    {
+      "id": "red_arrow",
+      "kind": "hot",
+      "window": [
+        120,
+        126
+      ],
+      "frames_scored": 15,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 130,
+        "ours": 130,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0085,
+        "ours": 0.0098
+      },
+      "extent_box": {
+        "ref": [
+          0.876,
+          0.829
+        ],
+        "ours": [
+          0.624,
+          0.556
+        ]
+      },
+      "iou_mean": 0.061,
+      "color_distance": 16.7,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "red_fire",
+      "kind": "fire",
+      "window": [
+        124,
+        140
+      ],
+      "frames_scored": 25,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 144,
+        "ours": 144,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0982,
+        "ours": 0.0929
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.886
+        ],
+        "ours": [
+          0.889,
+          0.831
+        ]
+      },
+      "iou_mean": 0.255,
+      "color_distance": 20.8,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "red_smoke",
+      "kind": "smoke",
+      "window": [
+        132,
+        152
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 132,
+        "ours": 132,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 141,
+        "ours": 141,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0247,
+        "ours": 0.0224
+      },
+      "extent_box": {
+        "ref": [
+          0.884,
+          0.763
+        ],
+        "ours": [
+          0.751,
+          0.735
+        ]
+      },
+      "iou_mean": 0.169,
+      "color_distance": 22.3,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "orange_beam",
+      "kind": "hot",
+      "window": [
+        624,
+        634
+      ],
+      "frames_scored": 19,
+      "onset_frame": {
+        "ref": 620,
+        "ours": 620,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 638,
+        "ours": 638,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.012,
+        "ours": 0.0117
+      },
+      "extent_box": {
+        "ref": [
+          0.877,
+          0.807
+        ],
+        "ours": [
+          0.879,
+          0.667
+        ]
+      },
+      "iou_mean": 0.021,
+      "color_distance": 20.2,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "orange_fire",
+      "kind": "fire",
+      "window": [
+        636,
+        656
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 632,
+        "ours": 632,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 660,
+        "ours": 660,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.1226,
+        "ours": 0.1276
+      },
+      "extent_box": {
+        "ref": [
+          0.827,
+          0.711
+        ],
+        "ours": [
+          0.844,
+          0.716
+        ]
+      },
+      "iou_mean": 0.241,
+      "color_distance": 17.2,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "orange_smoke",
+      "kind": "smoke",
+      "window": [
+        650,
+        678
+      ],
+      "frames_scored": 37,
+      "onset_frame": {
+        "ref": 647,
+        "ours": 647,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 671,
+        "ours": 671,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0768,
+        "ours": 0.0745
+      },
+      "extent_box": {
+        "ref": [
+          0.86,
+          0.848
+        ],
+        "ours": [
+          0.826,
+          0.595
+        ]
+      },
+      "iou_mean": 0.125,
+      "color_distance": 5.7,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "shockwave",
+      "kind": "hot",
+      "window": [
+        348,
+        358
+      ],
+      "frames_scored": 19,
+      "onset_frame": {
+        "ref": 347,
+        "ours": 347,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 362,
+        "ours": 362,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0516,
+        "ours": 0.0481
+      },
+      "extent_box": {
+        "ref": [
+          0.859,
+          0.846
+        ],
+        "ours": [
+          0.854,
+          0.844
+        ]
+      },
+      "iou_mean": 0.27,
+      "color_distance": 19.7,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "frost_burst",
+      "kind": "frost",
+      "window": [
+        350,
+        372
+      ],
+      "frames_scored": 31,
+      "onset_frame": {
+        "ref": 353,
+        "ours": 353,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 361,
+        "ours": 361,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0059,
+        "ours": 0.0048
+      },
+      "extent_box": {
+        "ref": [
+          0.838,
+          0.623
+        ],
+        "ours": [
+          0.684,
+          0.195
+        ]
+      },
+      "iou_mean": 0.044,
+      "color_distance": 4.1,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "tower_outline",
+      "kind": "green",
+      "window": [
+        792,
+        826
+      ],
+      "frames_scored": 43,
+      "onset_frame": {
+        "ref": 793,
+        "ours": 793,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 824,
+        "ours": 824,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0103,
+        "ours": 0.0107
+      },
+      "extent_box": {
+        "ref": [
+          0.212,
+          0.33
+        ],
+        "ours": [
+          0.216,
+          0.258
+        ]
+      },
+      "iou_mean": 0.136,
+      "color_distance": 13.3,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "meat_arc",
+      "kind": "pink",
+      "window": [
+        864,
+        914
+      ],
+      "frames_scored": 59,
+      "onset_frame": {
+        "ref": 860,
+        "ours": 860,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 918,
+        "ours": 918,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0341,
+        "ours": 0.0406
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.9
+        ],
+        "ours": [
+          0.889,
+          0.892
+        ]
+      },
+      "iou_mean": 0.17,
+      "color_distance": 20.6,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "town_frost",
+      "kind": "frost",
+      "window": [
+        928,
+        956
+      ],
+      "frames_scored": 37,
+      "onset_frame": {
+        "ref": 929,
+        "ours": 929,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 960,
+        "ours": 960,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.1761,
+        "ours": 0.1818
+      },
+      "extent_box": {
+        "ref": [
+          0.886,
+          0.67
+        ],
+        "ours": [
+          0.85,
+          0.56
+        ]
+      },
+      "iou_mean": 0.062,
+      "color_distance": 4.2,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "muzzle",
+      "kind": "hot",
+      "window": [
+        70,
+        110
+      ],
+      "frames_scored": 49,
+      "onset_frame": {
+        "ref": 66,
+        "ours": 66,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 114,
+        "ours": 114,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0065,
+        "ours": 0.0048
+      },
+      "extent_box": {
+        "ref": [
+          0.885,
+          0.799
+        ],
+        "ours": [
+          0.69,
+          0.554
+        ]
+      },
+      "iou_mean": 0.043,
+      "color_distance": 30.1,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "red_arrow_streak",
+      "kind": "hot",
+      "window": [
+        120,
+        126
+      ],
+      "frames_scored": 15,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 130,
+        "ours": 130,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0071,
+        "ours": 0.0085
+      },
+      "extent_box": {
+        "ref": [
+          0.854,
+          0.829
+        ],
+        "ours": [
+          0.606,
+          0.31
+        ]
+      },
+      "iou_mean": 0.059,
+      "color_distance": 23.1,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "ice_shield",
+      "kind": "aura",
+      "window": [
+        766,
+        820
+      ],
+      "frames_scored": 63,
+      "onset_frame": {
+        "ref": 762,
+        "ours": 762,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 824,
+        "ours": 824,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0342,
+        "ours": 0.0339
+      },
+      "extent_box": {
+        "ref": [
+          0.813,
+          0.779
+        ],
+        "ours": [
+          0.7,
+          0.662
+        ]
+      },
+      "iou_mean": 0.177,
+      "color_distance": 17.0,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "campfire",
+      "kind": "fire",
+      "window": [
+        74,
+        95
+      ],
+      "frames_scored": 30,
+      "onset_frame": {
+        "ref": 70,
+        "ours": 70,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 99,
+        "ours": 99,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.1051,
+        "ours": 0.0998
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.756
+        ],
+        "ours": [
+          0.861,
+          0.77
+        ]
+      },
+      "iou_mean": 0.369,
+      "color_distance": 5.3,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "furnace_flame",
+      "kind": "fire",
+      "window": [
+        400,
+        420
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 396,
+        "ours": 396,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 424,
+        "ours": 424,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.09,
+        "ours": 0.0092
+      },
+      "extent_box": {
+        "ref": [
+          0.822,
+          0.889
+        ],
+        "ours": [
+          0.806,
+          0.82
+        ]
+      },
+      "iou_mean": 0.065,
+      "color_distance": 24.9,
+      "missing_ours": false,
+      "missing_ref": false
+    },
+    {
+      "id": "snow",
+      "kind": "speck",
+      "window": [
+        40,
+        55
+      ],
+      "frames_scored": 24,
+      "onset_frame": {
+        "ref": 36,
+        "ours": null,
+        "err": null
+      },
+      "end_frame": {
+        "ref": 59,
+        "ours": null,
+        "err": null
+      },
+      "extent_area": {
+        "ref": 0.0001,
+        "ours": 0.0
+      },
+      "extent_box": {
+        "ref": [
+          0.874,
+          0.599
+        ],
+        "ours": null
+      },
+      "iou_mean": 0.0,
+      "color_distance": null,
+      "missing_ours": true,
+      "missing_ref": false
+    },
+    {
+      "id": "furnace_smash",
+      "kind": "delta",
+      "window": [
+        695,
+        708
+      ],
+      "frames_scored": 22,
+      "onset_frame": {
+        "ref": 691,
+        "ours": 691,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 712,
+        "ours": 712,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.2812,
+        "ours": 0.2858
+      },
+      "extent_box": {
+        "ref": [
+          0.884,
+          0.754
+        ],
+        "ours": [
+          0.889,
+          0.755
+        ]
+      },
+      "iou_mean": 0.179,
+      "color_distance": 50.9,
+      "missing_ours": false,
+      "missing_ref": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sourceSha": "83c3f043c9e989ed08caa8b62074e32559bce480",
+  "frames": 1110,
+  "note": "Scored out/frames from commit 83c3f04 (the delivered take) against /tmp/ref/frames. Global SSIM is downsampled luma. Motion windows are detected, not hand-labelled.",
+  "guardrail": {
+    "ssim_mean": 0.6167,
+    "ssim_min": 0.0519,
+    "rgb_distance_mean": 49.92,
+    "mad_mean": 25.95
+  },
+  "tier1": {
+    "ref_cuts_detected": [
+      990,
+      992
+    ],
+    "our_cuts_detected": [
+      372,
+      922,
+      931,
+      990
+    ],
+    "declared_hard_cuts": [
+      {
+        "frame": 990,
+        "ref_mad": 52.11,
+        "our_mad": 65.03
+      }
+    ],
+    "cam_move_start_err_frames": {
+      "median": 2.5,
+      "mean_abs": 4.29,
+      "max_abs": 17
+    },
+    "rhythm_lag_median": 1.0
+  },
+  "gapCheck": {
+    "refHardCut": "Detector spikes at f990 and f992. f990 is the declared town-to-whiteout cut. f992 is the whiteout flashing to full white, not a second scene cut.",
+    "ourFalseCut": "Detector spike at f372 confirms the gap analysis. Extra spikes at f922 and f931 are the town pop.",
+    "lateness": "S2 and S3 camera motion start 3 frames late, matching the gap analysis and the 0.1 s clock. S1 reads 7 frames late because the detector waits for the pan to exceed the threshold."
+  }
+}

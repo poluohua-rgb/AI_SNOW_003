@@ -1,0 +1,467 @@
+{
+ "_doc": "Reference measurement regions per material: [frame, x0, y0, x1, y1] in 720x900 reference pixels (frame n = time (n-1)/30). Used only to measure statistics; never copied into textures. 'cat' is the harness category whose pixels are compared on our side, limited to 'win' (defaults to the same rectangle grown by 'grow' px). Optional 'keep' {L_min, L_max, a_min, a_max} filters pixels by CIELAB on both sides (for sparse objects such as flying sticks). 'cat' may be a list (union of harness categories).",
+ "snow": {
+  "cat": "ground",
+  "ref": [
+   [
+    736,
+    80,
+    120,
+    420,
+    330
+   ],
+   [
+    406,
+    400,
+    110,
+    580,
+    330
+   ],
+   [
+    16,
+    440,
+    430,
+    560,
+    520
+   ]
+  ],
+  "grow": 10
+ },
+ "dirt": {
+  "cat": "patch",
+  "ref": [
+   [
+    79,
+    40,
+    640,
+    300,
+    780
+   ],
+   [
+    406,
+    180,
+    760,
+    330,
+    880
+   ]
+  ]
+ },
+ "fence_bark": {
+  "cat": "post",
+  "ref": [
+   [
+    16,
+    60,
+    645,
+    200,
+    672
+   ],
+   [
+    79,
+    20,
+    428,
+    120,
+    458
+   ],
+   [
+    16,
+    480,
+    574,
+    610,
+    614
+   ]
+  ]
+ },
+ "fence_band": {
+  "cat": "band",
+  "ref": [
+   [
+    16,
+    100,
+    708,
+    200,
+    719,
+    [
+     80,
+     650,
+     210,
+     664
+    ]
+   ],
+   [
+    79,
+    20,
+    468,
+    120,
+    490,
+    [
+     16,
+     403,
+     160,
+     417
+    ]
+   ],
+   [
+    16,
+    480,
+    624,
+    610,
+    650,
+    [
+     500,
+     603,
+     620,
+     632
+    ]
+   ]
+  ]
+ },
+ "roof_blue": {
+  "cat": "roofBlue",
+  "ref": [
+   [
+    880,
+    460,
+    760,
+    600,
+    840
+   ]
+  ],
+  "grow": 200
+ },
+ "roof_gold": {
+  "cat": "roofGold",
+  "ref": [
+   [
+    649,
+    255,
+    450,
+    330,
+    500
+   ],
+   [
+    670,
+    370,
+    620,
+    470,
+    690
+   ],
+   [
+    640,
+    262,
+    428,
+    340,
+    478
+   ]
+  ],
+  "grow": 200
+ },
+ "charred": {
+  "cat": "post",
+  "ref": [
+   [
+    670,
+    10,
+    700,
+    120,
+    780
+   ],
+   [
+    670,
+    300,
+    840,
+    440,
+    890
+   ]
+  ],
+  "keep": {
+   "L_max": 42
+  }
+ },
+ "furnace": {
+  "cat": "furnace",
+  "ref": [
+   [
+    880,
+    215,
+    695,
+    285,
+    740
+   ]
+  ],
+  "grow": 200
+ },
+ "tower_wood": {
+  "cat": "tower",
+  "ref": [
+   [
+    880,
+    55,
+    500,
+    150,
+    560
+   ]
+  ],
+  "grow": 200
+ },
+ "town_wall": {
+  "cat": "townWall",
+  "ref": [
+   [
+    967,
+    25,
+    350,
+    60,
+    540
+   ],
+   [
+    967,
+    150,
+    725,
+    330,
+    750
+   ]
+  ]
+ },
+ "town_roof": {
+  "cat": "townRoof",
+  "ref": [
+   [
+    967,
+    72,
+    468,
+    118,
+    518
+   ],
+   [
+    967,
+    266,
+    552,
+    310,
+    588
+   ]
+  ],
+  "grow": 200
+ },
+ "trees": {
+  "cat": [
+   "tree",
+   "ground"
+  ],
+  "ref": [
+   [
+    16,
+    0,
+    0,
+    380,
+    160
+   ]
+  ]
+ },
+ "bear_white": {
+  "cat": "bearWhite",
+  "ref": [
+   [
+    240,
+    375,
+    200,
+    440,
+    270
+   ],
+   [
+    420,
+    105,
+    262,
+    160,
+    330
+   ]
+  ],
+  "grow": 200
+ },
+ "bear_scales": {
+  "cat": "bearArmor",
+  "ref": [
+   [
+    736,
+    430,
+    340,
+    630,
+    460
+   ]
+  ],
+  "grow": 200
+ },
+ "parka": {
+  "cat": "parka",
+  "ref": [
+   [
+    16,
+    420,
+    692,
+    462,
+    716,
+    [
+     355,
+     625,
+     470,
+     700
+    ]
+   ],
+   [
+    16,
+    440,
+    655,
+    480,
+    668,
+    [
+     355,
+     625,
+     470,
+     700
+    ]
+   ]
+  ],
+  "grow": 200
+ },
+ "meat": {
+  "cat": "meat",
+  "ref": [
+   [
+    880,
+    440,
+    250,
+    530,
+    360
+   ]
+  ],
+  "keep": {
+   "a_min": 15
+  },
+  "grow": 200
+ },
+ "sticks": {
+  "cat": "sticks",
+  "ref": [
+   [
+    440,
+    90,
+    330,
+    330,
+    380
+   ]
+  ],
+  "keep": {
+   "a_min": 6
+  },
+  "grow": 200
+ },
+ "fence_band_red": {
+  "cat": "band",
+  "ref": [
+   [
+    16,
+    330,
+    498,
+    395,
+    528,
+    [
+     300,
+     450,
+     420,
+     520
+    ]
+   ]
+  ]
+ },
+ "fence_orange": {
+  "cat": [
+   "post",
+   "band"
+  ],
+  "ref": [
+   [
+    640,
+    430,
+    672,
+    600,
+    712
+   ]
+  ]
+ },
+ "furnace_base": {
+  "cat": "furnaceBase",
+  "ref": [
+   [
+    880,
+    180,
+    748,
+    320,
+    828
+   ]
+  ],
+  "win": [
+   172,
+   745,
+   310,
+   805
+  ]
+ },
+ "parka_check": {
+  "cat": "parka",
+  "ref": [
+   [
+    38,
+    380,
+    615,
+    470,
+    690,
+    [
+     365,
+     660,
+     480,
+     720
+    ]
+   ],
+   [
+    75,
+    370,
+    515,
+    395,
+    550,
+    [
+     351,
+     520,
+     462,
+     598
+    ]
+   ]
+  ],
+  "grow": 200
+ },
+ "furnace_check": {
+  "cat": "furnace",
+  "ref": [
+   [
+    592,
+    180,
+    712,
+    248,
+    765
+   ]
+  ],
+  "grow": 200
+ },
+ "bear_scales_check": {
+  "cat": "bearArmor",
+  "ref": [
+   [
+    670,
+    130,
+    450,
+    260,
+    570
+   ]
+  ],
+  "grow": 200
+ }
+}

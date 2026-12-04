@@ -1,0 +1,280 @@
+{
+ "workstream": "A",
+ "commit_base": "a2550c6",
+ "note": "Texture/model pass 2 on render baseline v2: bounded chroma/tone levers and soft highlight knee (undoes runaway fits), overlapping silver scales + soft fur on the armoured bear, white bear belly shading, chief/red harness+pouches+beard geometry with leather texture, recruit knit caps/collars/gloves, lighter slimmer pines. v2a = untuned on baseline v2, v2t5 = previous best (runaway levers), v2c11 = this pass.",
+ "mean": {
+  "v2a": 0.516,
+  "v2t5": 0.646,
+  "v2c11": 0.642
+ },
+ "materials": {
+  "snow": {
+   "score": 0.45,
+   "dE": 3.13,
+   "sd_ratio": [
+    1.49,
+    0.79,
+    0.53
+   ],
+   "spec_db": 6.05,
+   "orient": 0.278
+  },
+  "dirt": {
+   "score": 0.761,
+   "dE": 0.15,
+   "sd_ratio": [
+    0.96,
+    0.57,
+    0.63
+   ],
+   "spec_db": 1.82,
+   "orient": 0.116
+  },
+  "fence_bark": {
+   "score": 0.847,
+   "dE": 0.21,
+   "sd_ratio": [
+    1.08,
+    0.84,
+    1.05
+   ],
+   "spec_db": 1.73,
+   "orient": 0.151
+  },
+  "fence_band": {
+   "score": 0.732,
+   "dE": 0.16,
+   "sd_ratio": [
+    1.22,
+    0.99,
+    0.39
+   ],
+   "spec_db": 2.08,
+   "orient": 0.148
+  },
+  "roof_blue": {
+   "score": 0.768,
+   "dE": 0.48,
+   "sd_ratio": [
+    1.0,
+    0.83,
+    1.03
+   ],
+   "spec_db": 2.71,
+   "orient": 0.321
+  },
+  "roof_gold": {
+   "score": 0.714,
+   "dE": 0.52,
+   "sd_ratio": [
+    1.0,
+    1.31,
+    0.75
+   ],
+   "spec_db": 3.15,
+   "orient": 0.295
+  },
+  "charred": {
+   "score": 0.629,
+   "dE": 1.55,
+   "sd_ratio": [
+    1.04,
+    1.03,
+    0.72
+   ],
+   "spec_db": 6.46,
+   "orient": 0.141
+  },
+  "furnace": {
+   "score": 0.503,
+   "dE": 0.31,
+   "sd_ratio": [
+    1.17,
+    1.05,
+    3.01
+   ],
+   "spec_db": 7.43,
+   "orient": 0.327
+  },
+  "tower_wood": {
+   "score": 0.649,
+   "dE": 1.11,
+   "sd_ratio": [
+    0.93,
+    1.17,
+    0.44
+   ],
+   "spec_db": 2.69,
+   "orient": 0.339
+  },
+  "town_wall": {
+   "score": 0.64,
+   "dE": 0.91,
+   "sd_ratio": [
+    0.92,
+    0.98,
+    0.52
+   ],
+   "spec_db": 4.25,
+   "orient": 0.272
+  },
+  "town_roof": {
+   "score": 0.853,
+   "dE": 0.41,
+   "sd_ratio": [
+    1.01,
+    0.78,
+    0.85
+   ],
+   "spec_db": 1.04,
+   "orient": 0.168
+  },
+  "trees": {
+   "score": 0.35,
+   "dE": 4.56,
+   "sd_ratio": [
+    0.57,
+    0.55,
+    0.21
+   ],
+   "spec_db": 23.25,
+   "orient": 0.144
+  },
+  "bear_white": {
+   "score": 0.593,
+   "dE": 2.76,
+   "sd_ratio": [
+    1.42,
+    0.94,
+    1.15
+   ],
+   "spec_db": 7.52,
+   "orient": 0.092
+  },
+  "bear_scales": {
+   "score": 0.663,
+   "dE": 0.95,
+   "sd_ratio": [
+    0.94,
+    0.7,
+    0.58
+   ],
+   "spec_db": 4.42,
+   "orient": 0.057
+  },
+  "parka": {
+   "score": 0.518,
+   "dE": 0.27,
+   "sd_ratio": [
+    1.75,
+    1.5,
+    0.77
+   ],
+   "spec_db": 8.56,
+   "orient": 0.311
+  },
+  "meat": {
+   "score": 0.666,
+   "dE": 0.42,
+   "sd_ratio": [
+    0.64,
+    0.5,
+    0.25
+   ],
+   "spec_db": 1.53,
+   "orient": 0.04
+  },
+  "sticks": {
+   "score": 0.694,
+   "dE": 1.15,
+   "sd_ratio": [
+    0.85,
+    0.88,
+    0.54
+   ],
+   "spec_db": 3.51,
+   "orient": 0.087
+  },
+  "fence_band_red": {
+   "score": 0.572,
+   "dE": 0.18,
+   "sd_ratio": [
+    1.13,
+    0.29,
+    0.51
+   ],
+   "spec_db": null,
+   "orient": 0.296
+  },
+  "fence_orange": {
+   "score": 0.604,
+   "dE": 2.93,
+   "sd_ratio": [
+    0.7,
+    0.83,
+    0.33
+   ],
+   "spec_db": null,
+   "orient": 0.104
+  }
+ },
+ "history": {
+  "v2a": {
+   "snow": 0.552,
+   "dirt": 0.513,
+   "fence_bark": 0.665,
+   "fence_band": 0.571,
+   "roof_blue": 0.44,
+   "roof_gold": 0.631,
+   "charred": 0.476,
+   "furnace": 0.449,
+   "tower_wood": 0.637,
+   "town_wall": 0.573,
+   "town_roof": 0.749,
+   "trees": 0.45,
+   "bear_white": 0.5,
+   "bear_scales": 0.539,
+   "parka": 0.381,
+   "meat": 0.524,
+   "sticks": 0.329,
+   "fence_band_red": 0.335,
+   "fence_orange": 0.495
+  },
+  "v2t5": {
+   "snow": 0.473,
+   "dirt": 0.723,
+   "fence_bark": 0.874,
+   "fence_band": 0.722,
+   "roof_blue": 0.753,
+   "roof_gold": 0.686,
+   "charred": 0.637,
+   "furnace": 0.509,
+   "tower_wood": 0.644,
+   "town_wall": 0.719,
+   "town_roof": 0.838,
+   "trees": 0.498,
+   "bear_white": 0.541,
+   "bear_scales": 0.678,
+   "parka": 0.518,
+   "meat": 0.603,
+   "sticks": 0.669,
+   "fence_band_red": 0.573,
+   "fence_orange": 0.613
+  }
+ },
+ "guardrail": {
+  "this_pass": {
+   "ssim_mean": 0.5523,
+   "ssim_min": -0.064,
+   "rgb_distance_mean": 56.58,
+   "mad_mean": 29.99
+  },
+  "baseline_v2": {
+   "ssim_mean": 0.5403,
+   "ssim_min": -0.0316,
+   "rgb_distance_mean": 56.57,
+   "mad_mean": 29.67
+  },
+  "note": "npm run fidelity on 536ccdc (a2550c6 + this pass); baseline_v2 is fidelity/runs/20261201-v2.json. Includes the code workstream retiming in a2550c6."
+ }
+}

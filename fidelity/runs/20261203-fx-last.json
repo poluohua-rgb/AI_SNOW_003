@@ -1,0 +1,793 @@
+{
+  "effects": [
+    {
+      "id": "red_arrow",
+      "kind": "hot",
+      "window": [
+        120,
+        126
+      ],
+      "frames_scored": 15,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 130,
+        "ours": 130,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0082,
+        "ours": 0.0097
+      },
+      "extent_box": {
+        "ref": [
+          0.881,
+          0.829
+        ],
+        "ours": [
+          0.624,
+          0.556
+        ]
+      },
+      "iou_mean": 0.055,
+      "color_distance": 17.4,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.5393,
+        "off": 0.5152,
+        "delta": 0.0241,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "red_fire",
+      "kind": "fire",
+      "window": [
+        124,
+        140
+      ],
+      "frames_scored": 25,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 144,
+        "ours": 144,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0977,
+        "ours": 0.0929
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.886
+        ],
+        "ours": [
+          0.889,
+          0.831
+        ]
+      },
+      "iou_mean": 0.255,
+      "color_distance": 22.4,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.549,
+        "off": 0.4711,
+        "delta": 0.0779,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "red_smoke",
+      "kind": "smoke",
+      "window": [
+        132,
+        152
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 132,
+        "ours": 132,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 141,
+        "ours": 141,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0267,
+        "ours": 0.0228
+      },
+      "extent_box": {
+        "ref": [
+          0.883,
+          0.818
+        ],
+        "ours": [
+          0.751,
+          0.736
+        ]
+      },
+      "iou_mean": 0.17,
+      "color_distance": 21.3,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.5459,
+        "off": 0.4821,
+        "delta": 0.0638,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "orange_beam",
+      "kind": "hot",
+      "window": [
+        624,
+        634
+      ],
+      "frames_scored": 19,
+      "onset_frame": {
+        "ref": 623,
+        "ours": 623,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 638,
+        "ours": 638,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0114,
+        "ours": 0.0112
+      },
+      "extent_box": {
+        "ref": [
+          0.877,
+          0.815
+        ],
+        "ours": [
+          0.885,
+          0.653
+        ]
+      },
+      "iou_mean": 0.016,
+      "color_distance": 21.0,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.6382,
+        "off": 0.5767,
+        "delta": 0.0615,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "orange_fire",
+      "kind": "fire",
+      "window": [
+        636,
+        656
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 632,
+        "ours": 632,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 660,
+        "ours": 660,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.122,
+        "ours": 0.1308
+      },
+      "extent_box": {
+        "ref": [
+          0.826,
+          0.715
+        ],
+        "ours": [
+          0.857,
+          0.726
+        ]
+      },
+      "iou_mean": 0.208,
+      "color_distance": 14.4,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.5213,
+        "off": 0.5215,
+        "delta": -0.0002,
+        "fail": true,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "orange_smoke",
+      "kind": "smoke",
+      "window": [
+        650,
+        678
+      ],
+      "frames_scored": 37,
+      "onset_frame": {
+        "ref": 647,
+        "ours": 647,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 671,
+        "ours": 671,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.08,
+        "ours": 0.043
+      },
+      "extent_box": {
+        "ref": [
+          0.86,
+          0.847
+        ],
+        "ours": [
+          0.857,
+          0.609
+        ]
+      },
+      "iou_mean": 0.072,
+      "color_distance": 7.9,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.3647,
+        "off": 0.3474,
+        "delta": 0.0173,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "shockwave",
+      "kind": "hot",
+      "window": [
+        348,
+        358
+      ],
+      "frames_scored": 19,
+      "onset_frame": {
+        "ref": 347,
+        "ours": 348,
+        "err": 1
+      },
+      "end_frame": {
+        "ref": 362,
+        "ours": 362,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0492,
+        "ours": 0.0436
+      },
+      "extent_box": {
+        "ref": [
+          0.864,
+          0.847
+        ],
+        "ours": [
+          0.848,
+          0.847
+        ]
+      },
+      "iou_mean": 0.248,
+      "color_distance": 20.8,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.3741,
+        "off": 0.3398,
+        "delta": 0.0343,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "frost_burst",
+      "kind": "frost",
+      "window": [
+        350,
+        372
+      ],
+      "frames_scored": 31,
+      "onset_frame": {
+        "ref": 353,
+        "ours": 354,
+        "err": 1
+      },
+      "end_frame": {
+        "ref": 360,
+        "ours": 361,
+        "err": 1
+      },
+      "extent_area": {
+        "ref": 0.0045,
+        "ours": 0.004
+      },
+      "extent_box": {
+        "ref": [
+          0.843,
+          0.632
+        ],
+        "ours": [
+          0.679,
+          0.204
+        ]
+      },
+      "iou_mean": 0.024,
+      "color_distance": 3.4,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.4512,
+        "off": 0.4334,
+        "delta": 0.0178,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "tower_outline",
+      "kind": "green",
+      "window": [
+        792,
+        826
+      ],
+      "frames_scored": 43,
+      "onset_frame": {
+        "ref": 793,
+        "ours": 793,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 824,
+        "ours": 824,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0097,
+        "ours": 0.0107
+      },
+      "extent_box": {
+        "ref": [
+          0.211,
+          0.334
+        ],
+        "ours": [
+          0.216,
+          0.258
+        ]
+      },
+      "iou_mean": 0.129,
+      "color_distance": 18.1,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.6816,
+        "off": 0.679,
+        "delta": 0.0026,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "meat_arc",
+      "kind": "pink",
+      "window": [
+        864,
+        914
+      ],
+      "frames_scored": 59,
+      "onset_frame": {
+        "ref": 860,
+        "ours": 860,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 918,
+        "ours": 918,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0334,
+        "ours": 0.0407
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.897
+        ],
+        "ours": [
+          0.889,
+          0.85
+        ]
+      },
+      "iou_mean": 0.164,
+      "color_distance": 20.8,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.6846,
+        "off": 0.6852,
+        "delta": -0.0006,
+        "fail": true,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "town_frost",
+      "kind": "frost",
+      "window": [
+        928,
+        956
+      ],
+      "frames_scored": 37,
+      "onset_frame": {
+        "ref": 931,
+        "ours": null,
+        "err": null
+      },
+      "end_frame": {
+        "ref": 960,
+        "ours": null,
+        "err": null
+      },
+      "extent_area": {
+        "ref": 0.1556,
+        "ours": 0.0036
+      },
+      "extent_box": {
+        "ref": [
+          0.886,
+          0.673
+        ],
+        "ours": [
+          0.85,
+          0.588
+        ]
+      },
+      "iou_mean": 0.009,
+      "color_distance": 18.9,
+      "missing_ours": true,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.3644,
+        "off": 0.3007,
+        "delta": 0.0637,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "muzzle",
+      "kind": "hot",
+      "window": [
+        70,
+        110
+      ],
+      "frames_scored": 49,
+      "onset_frame": {
+        "ref": 66,
+        "ours": 66,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 114,
+        "ours": 114,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0062,
+        "ours": 0.0064
+      },
+      "extent_box": {
+        "ref": [
+          0.886,
+          0.801
+        ],
+        "ours": [
+          0.755,
+          0.508
+        ]
+      },
+      "iou_mean": 0.016,
+      "color_distance": 29.3,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.4753,
+        "off": 0.477,
+        "delta": -0.0017,
+        "fail": true,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "red_arrow_streak",
+      "kind": "hot",
+      "window": [
+        120,
+        126
+      ],
+      "frames_scored": 15,
+      "onset_frame": {
+        "ref": 120,
+        "ours": 120,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 130,
+        "ours": 130,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0068,
+        "ours": 0.0084
+      },
+      "extent_box": {
+        "ref": [
+          0.863,
+          0.828
+        ],
+        "ours": [
+          0.608,
+          0.31
+        ]
+      },
+      "iou_mean": 0.055,
+      "color_distance": 22.5,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.5393,
+        "off": 0.5152,
+        "delta": 0.0241,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "ice_shield",
+      "kind": "aura",
+      "window": [
+        766,
+        820
+      ],
+      "frames_scored": 63,
+      "onset_frame": {
+        "ref": 762,
+        "ours": 766,
+        "err": 4
+      },
+      "end_frame": {
+        "ref": 824,
+        "ours": 824,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0337,
+        "ours": 0.0171
+      },
+      "extent_box": {
+        "ref": [
+          0.813,
+          0.781
+        ],
+        "ours": [
+          0.572,
+          0.421
+        ]
+      },
+      "iou_mean": 0.079,
+      "color_distance": 29.2,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.713,
+        "off": 0.709,
+        "delta": 0.004,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "campfire",
+      "kind": "fire",
+      "window": [
+        74,
+        95
+      ],
+      "frames_scored": 30,
+      "onset_frame": {
+        "ref": 70,
+        "ours": 70,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 99,
+        "ours": 99,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.1041,
+        "ours": 0.136
+      },
+      "extent_box": {
+        "ref": [
+          0.889,
+          0.78
+        ],
+        "ours": [
+          0.833,
+          0.882
+        ]
+      },
+      "iou_mean": 0.492,
+      "color_distance": 5.7,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.4241,
+        "off": 0.4251,
+        "delta": -0.001,
+        "fail": true,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "furnace_flame",
+      "kind": "fire",
+      "window": [
+        400,
+        420
+      ],
+      "frames_scored": 29,
+      "onset_frame": {
+        "ref": 396,
+        "ours": 396,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 424,
+        "ours": 424,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.0882,
+        "ours": 0.0101
+      },
+      "extent_box": {
+        "ref": [
+          0.822,
+          0.889
+        ],
+        "ours": [
+          0.806,
+          0.824
+        ]
+      },
+      "iou_mean": 0.066,
+      "color_distance": 29.0,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.6024,
+        "off": 0.6021,
+        "delta": 0.0003,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "snow",
+      "kind": "speck",
+      "window": [
+        40,
+        55
+      ],
+      "frames_scored": 24,
+      "onset_frame": {
+        "ref": 36,
+        "ours": null,
+        "err": null
+      },
+      "end_frame": {
+        "ref": 59,
+        "ours": null,
+        "err": null
+      },
+      "extent_area": {
+        "ref": 0.0001,
+        "ours": 0.0
+      },
+      "extent_box": {
+        "ref": [
+          0.877,
+          0.567
+        ],
+        "ours": null
+      },
+      "iou_mean": 0.0,
+      "color_distance": null,
+      "missing_ours": true,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.6535,
+        "off": 0.6535,
+        "delta": 0.0,
+        "fail": false,
+        "frames": "scored"
+      }
+    },
+    {
+      "id": "furnace_smash",
+      "kind": "delta",
+      "window": [
+        695,
+        708
+      ],
+      "frames_scored": 14,
+      "onset_frame": {
+        "ref": 691,
+        "ours": 691,
+        "err": 0
+      },
+      "end_frame": {
+        "ref": 704,
+        "ours": 704,
+        "err": 0
+      },
+      "extent_area": {
+        "ref": 0.2321,
+        "ours": 0.1026
+      },
+      "extent_box": {
+        "ref": [
+          0.883,
+          0.758
+        ],
+        "ours": [
+          0.861,
+          0.55
+        ]
+      },
+      "iou_mean": 0.15,
+      "color_distance": 31.1,
+      "missing_ours": false,
+      "missing_ref": false,
+      "ssim": {
+        "on": 0.4128,
+        "off": 0.4107,
+        "delta": 0.0021,
+        "fail": false,
+        "frames": "scored"
+      }
+    }
+  ]
+}

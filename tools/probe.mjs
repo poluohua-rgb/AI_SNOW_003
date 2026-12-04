@@ -1,0 +1,21 @@
+import puppeteer from 'puppeteer-core';
+const t = Number(process.argv[2]);
+const pts = JSON.parse(process.argv[3] || '[]');
+const browser = await puppeteer.launch({ executablePath: '/usr/local/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 720, height: 900, deviceScaleFactor: 1 });
+page.on('pageerror', (e) => console.error('PAGE ERROR', e.message));
+page.on('requestfailed', (r) => console.error('REQ FAILED', r.url()));
+page.on('response', (r) => { if (r.status() >= 400) console.error('HTTP', r.status(), r.url()); });
+await page.goto('http://127.0.0.1:5173/?capture=1', { waitUntil: 'networkidle0' });
+await page.evaluate(() => window.__ready);
+const res = await page.evaluate((t, pts) => {
+  window.__seek(t);
+  const d = window.__director;
+  const out = { cam: d.camera.position.toArray().map((v) => +v.toFixed(2)), fov: d.camera.fov, aspect: d.camera.aspect, pts: pts.map((p) => d.project(...p).map((v) => Math.round(v))) };
+  out.main = d.main.position.toArray().map((v) => +v.toFixed(2));
+  out.mainScale = d.main.scale.x;
+  return out;
+}, t, pts);
+console.log(JSON.stringify(res));
+await browser.close();

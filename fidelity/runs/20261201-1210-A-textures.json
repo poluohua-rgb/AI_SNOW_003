@@ -1,0 +1,576 @@
+{
+ "materials": {
+  "snow": {
+   "dE": 0.78,
+   "sd_ratio": [
+    1.13,
+    0.95,
+    0.92
+   ],
+   "spec_db": 2.08,
+   "orient": 0.228,
+   "score": 0.805,
+   "pass": false,
+   "cat": "ground",
+   "how": [
+    "win",
+    "win",
+    "win"
+   ],
+   "n": 140419,
+   "ref_rgb": "#d4dfec",
+   "our_rgb": "#d4dfec",
+   "ref_sd": [
+    0.8,
+    0.5,
+    1.0
+   ],
+   "our_sd": [
+    1.0,
+    0.4,
+    0.9
+   ]
+  },
+  "dirt": {
+   "dE": 0.44,
+   "sd_ratio": [
+    1.08,
+    0.7,
+    0.89
+   ],
+   "spec_db": 2.89,
+   "orient": 0.16,
+   "score": 0.762,
+   "pass": false,
+   "cat": "patch",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 164972,
+   "ref_rgb": "#b88c84",
+   "our_rgb": "#b88c84",
+   "ref_sd": [
+    4.6,
+    3.4,
+    5.7
+   ],
+   "our_sd": [
+    5.0,
+    2.2,
+    5.0
+   ]
+  },
+  "fence_bark": {
+   "dE": 0.16,
+   "sd_ratio": [
+    0.63,
+    1.0,
+    1.15
+   ],
+   "spec_db": 3.39,
+   "orient": 0.247,
+   "score": 0.721,
+   "pass": false,
+   "cat": "post",
+   "how": [
+    "win",
+    "win",
+    "win"
+   ],
+   "n": 41304,
+   "ref_rgb": "#533739",
+   "our_rgb": "#533739",
+   "ref_sd": [
+    7.1,
+    2.2,
+    2.6
+   ],
+   "our_sd": [
+    4.3,
+    2.2,
+    3.0
+   ]
+  },
+  "fence_band": {
+   "dE": 0.42,
+   "sd_ratio": [
+    0.56,
+    0.7,
+    0.4
+   ],
+   "spec_db": 5.08,
+   "orient": 0.354,
+   "score": 0.466,
+   "pass": false,
+   "cat": "band",
+   "how": [
+    "win",
+    "win",
+    "win"
+   ],
+   "n": 19842,
+   "ref_rgb": "#29427e",
+   "our_rgb": "#29427e",
+   "ref_sd": [
+    5.5,
+    2.8,
+    7.6
+   ],
+   "our_sd": [
+    2.9,
+    1.8,
+    2.7
+   ]
+  },
+  "roof_blue": {
+   "dE": 0.88,
+   "sd_ratio": [
+    0.99,
+    0.84,
+    0.84
+   ],
+   "spec_db": 2.67,
+   "orient": 0.188,
+   "score": 0.777,
+   "pass": false,
+   "cat": "roofBlue",
+   "how": [
+    "win"
+   ],
+   "n": 12409,
+   "ref_rgb": "#4b6fad",
+   "our_rgb": "#4b6fad",
+   "ref_sd": [
+    16.9,
+    9.3,
+    16.0
+   ],
+   "our_sd": [
+    16.8,
+    7.7,
+    13.4
+   ]
+  },
+  "roof_gold": {
+   "dE": 0.31,
+   "sd_ratio": [
+    1.0,
+    0.97,
+    0.97
+   ],
+   "spec_db": 3.03,
+   "orient": 0.304,
+   "score": 0.782,
+   "pass": false,
+   "cat": "roofGold",
+   "how": [
+    "win",
+    "win",
+    "win"
+   ],
+   "n": 26611,
+   "ref_rgb": "#a97b57",
+   "our_rgb": "#a87b56",
+   "ref_sd": [
+    13.8,
+    10.0,
+    15.2
+   ],
+   "our_sd": [
+    13.8,
+    9.7,
+    14.8
+   ]
+  },
+  "charred": {
+   "dE": 0.49,
+   "sd_ratio": [
+    0.7,
+    0.74,
+    0.58
+   ],
+   "spec_db": 4.41,
+   "orient": 0.19,
+   "score": 0.612,
+   "pass": false,
+   "cat": "post",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 15121,
+   "ref_rgb": "#262736",
+   "our_rgb": "#262736",
+   "ref_sd": [
+    8.0,
+    1.5,
+    3.6
+   ],
+   "our_sd": [
+    5.5,
+    1.0,
+    1.9
+   ]
+  },
+  "furnace": {
+   "dE": 0.41,
+   "sd_ratio": [
+    1.01,
+    1.53,
+    3.23
+   ],
+   "spec_db": 7.91,
+   "orient": 0.259,
+   "score": 0.481,
+   "pass": false,
+   "cat": "furnace",
+   "how": [
+    "win"
+   ],
+   "n": 6598,
+   "ref_rgb": "#675353",
+   "our_rgb": "#675353",
+   "ref_sd": [
+    9.6,
+    2.6,
+    2.2
+   ],
+   "our_sd": [
+    9.7,
+    4.2,
+    8.3
+   ]
+  },
+  "tower_wood": {
+   "dE": 1.42,
+   "sd_ratio": [
+    0.98,
+    1.24,
+    0.22
+   ],
+   "spec_db": 3.46,
+   "orient": 0.366,
+   "score": 0.518,
+   "pass": false,
+   "cat": "tower",
+   "how": [
+    "win"
+   ],
+   "n": 20238,
+   "ref_rgb": "#422f3b",
+   "our_rgb": "#422f3b",
+   "ref_sd": [
+    12.7,
+    2.6,
+    12.8
+   ],
+   "our_sd": [
+    12.5,
+    3.4,
+    2.4
+   ]
+  },
+  "town_wall": {
+   "dE": 2.44,
+   "sd_ratio": [
+    0.79,
+    0.94,
+    0.32
+   ],
+   "spec_db": 3.3,
+   "orient": 0.26,
+   "score": 0.563,
+   "pass": false,
+   "cat": "townWall",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 25214,
+   "ref_rgb": "#667299",
+   "our_rgb": "#6976a2",
+   "ref_sd": [
+    15.2,
+    4.7,
+    11.0
+   ],
+   "our_sd": [
+    11.9,
+    4.4,
+    3.2
+   ]
+  },
+  "town_roof": {
+   "dE": 0.79,
+   "sd_ratio": [
+    1.0,
+    0.76,
+    0.67
+   ],
+   "spec_db": 1.87,
+   "orient": 0.187,
+   "score": 0.774,
+   "pass": false,
+   "cat": "townRoof",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 9856,
+   "ref_rgb": "#7f93c8",
+   "our_rgb": "#7f93c8",
+   "ref_sd": [
+    13.4,
+    5.2,
+    12.4
+   ],
+   "our_sd": [
+    13.4,
+    3.8,
+    8.2
+   ]
+  },
+  "trees": {
+   "dE": 2.24,
+   "sd_ratio": [
+    1.25,
+    1.48,
+    1.21
+   ],
+   "spec_db": 15.26,
+   "orient": 0.174,
+   "score": 0.554,
+   "pass": false,
+   "cat": [
+    "tree",
+    "ground"
+   ],
+   "how": [
+    "win"
+   ],
+   "n": 97130,
+   "ref_rgb": "#c5cfe0",
+   "our_rgb": "#ccd7e5",
+   "ref_sd": [
+    9.5,
+    1.1,
+    3.6
+   ],
+   "our_sd": [
+    11.9,
+    1.9,
+    4.4
+   ]
+  },
+  "bear_white": {
+   "dE": 3.46,
+   "sd_ratio": [
+    1.58,
+    1.08,
+    3.75
+   ],
+   "spec_db": 9.38,
+   "orient": 0.182,
+   "score": 0.395,
+   "pass": false,
+   "cat": "bearWhite",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 31266,
+   "ref_rgb": "#cacdd8",
+   "our_rgb": "#c2cdd8",
+   "ref_sd": [
+    5.0,
+    1.0,
+    1.4
+   ],
+   "our_sd": [
+    8.2,
+    1.1,
+    6.6
+   ]
+  },
+  "bear_scales": {
+   "dE": 0.45,
+   "sd_ratio": [
+    0.87,
+    0.53,
+    0.71
+   ],
+   "spec_db": 5.79,
+   "orient": 0.064,
+   "score": 0.597,
+   "pass": false,
+   "cat": "bearArmor",
+   "how": [
+    "win"
+   ],
+   "n": 16220,
+   "ref_rgb": "#9ca7c3",
+   "our_rgb": "#9ca7c3",
+   "ref_sd": [
+    11.4,
+    2.6,
+    6.9
+   ],
+   "our_sd": [
+    9.8,
+    1.1,
+    4.8
+   ]
+  },
+  "parka": {
+   "dE": 2.01,
+   "sd_ratio": [
+    0.95,
+    3.38,
+    2.94
+   ],
+   "spec_db": 14.64,
+   "orient": 0.225,
+   "score": 0.393,
+   "pass": false,
+   "cat": "parka",
+   "how": [
+    "win",
+    "win"
+   ],
+   "n": 16271,
+   "ref_rgb": "#244c74",
+   "our_rgb": "#234c74",
+   "ref_sd": [
+    6.4,
+    2.8,
+    4.3
+   ],
+   "our_sd": [
+    6.0,
+    10.6,
+    13.7
+   ]
+  },
+  "meat": {
+   "dE": 0.26,
+   "sd_ratio": [
+    0.76,
+    1.02,
+    0.72
+   ],
+   "spec_db": 4.68,
+   "orient": 0.058,
+   "score": 0.708,
+   "pass": false,
+   "cat": "meat",
+   "how": [
+    "win"
+   ],
+   "n": 17159,
+   "ref_rgb": "#c68196",
+   "our_rgb": "#c58095",
+   "ref_sd": [
+    14.9,
+    8.4,
+    7.3
+   ],
+   "our_sd": [
+    11.2,
+    8.6,
+    5.1
+   ]
+  },
+  "sticks": {
+   "dE": 2.55,
+   "sd_ratio": [
+    0.71,
+    0.81,
+    1.24
+   ],
+   "spec_db": null,
+   "orient": 0.062,
+   "score": 0.772,
+   "pass": false,
+   "cat": "sticks",
+   "how": [
+    "win"
+   ],
+   "n": 19945,
+   "ref_rgb": "#cfa099",
+   "our_rgb": "#c6a099",
+   "ref_sd": [
+    11.8,
+    5.0,
+    5.2
+   ],
+   "our_sd": [
+    8.3,
+    4.0,
+    6.5
+   ]
+  },
+  "fence_band_red": {
+   "dE": 0.09,
+   "sd_ratio": [
+    0.66,
+    0.34,
+    0.55
+   ],
+   "spec_db": 7.0,
+   "orient": 0.234,
+   "score": 0.439,
+   "pass": false,
+   "cat": "band",
+   "how": [
+    "win"
+   ],
+   "n": 5641,
+   "ref_rgb": "#593042",
+   "our_rgb": "#593042",
+   "ref_sd": [
+    3.2,
+    6.2,
+    2.6
+   ],
+   "our_sd": [
+    1.9,
+    1.8,
+    1.2
+   ]
+  },
+  "fence_orange": {
+   "dE": 13.35,
+   "sd_ratio": [
+    0.7,
+    0.49,
+    1.07
+   ],
+   "spec_db": null,
+   "orient": 0.189,
+   "score": 0.423,
+   "pass": false,
+   "cat": [
+    "post",
+    "band"
+   ],
+   "how": [
+    "win"
+   ],
+   "n": 2943,
+   "ref_rgb": "#a76541",
+   "our_rgb": "#744b33",
+   "ref_sd": [
+    13.9,
+    6.9,
+    17.4
+   ],
+   "our_sd": [
+    9.6,
+    3.1,
+    18.6
+   ]
+  }
+ },
+ "mean": 0.607
+}

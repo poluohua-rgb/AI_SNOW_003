@@ -1,0 +1,898 @@
+{
+  "note": "Projected through the director camera. cx,cy,w are percent of frame width, h of frame height. err_px uses 720x900. Chief height is calibrated to the file-31 gap box.",
+  "checks": [
+    {
+      "shot": "S1",
+      "file": 1,
+      "id": "bear1",
+      "ref": {
+        "cx": 72,
+        "cy": 22,
+        "w": null,
+        "h": 15
+      },
+      "ours": {
+        "cx": 73.3,
+        "cy": 20.2,
+        "w": 13.1,
+        "h": 16,
+        "feet": [
+          73,
+          26.6
+        ]
+      },
+      "err": {
+        "cx": 1.3,
+        "cy": -1.8,
+        "h": 1
+      },
+      "err_px": {
+        "cx": 9.4,
+        "cy": -16.2,
+        "h": 9
+      },
+      "size_err_h_pct": 6.7
+    },
+    {
+      "shot": "S1",
+      "file": 1,
+      "id": "main",
+      "ref": {
+        "cx": 36,
+        "cy": 73,
+        "w": null,
+        "h": 18
+      },
+      "ours": {
+        "cx": 35.6,
+        "cy": 74.5,
+        "h": 18.4,
+        "w": null,
+        "feet": [
+          36.1,
+          83.7
+        ]
+      },
+      "err": {
+        "cx": -0.4,
+        "cy": 1.5,
+        "h": 0.4
+      },
+      "err_px": {
+        "cx": -2.9,
+        "cy": 13.5,
+        "h": 3.6
+      },
+      "size_err_h_pct": 2.2
+    },
+    {
+      "shot": "S1",
+      "file": 31,
+      "id": "bear1",
+      "ref": {
+        "cx": 60,
+        "cy": 34,
+        "w": null,
+        "h": 19
+      },
+      "ours": {
+        "cx": 56.1,
+        "cy": 31.9,
+        "w": 17.4,
+        "h": 17.4,
+        "feet": [
+          56.2,
+          38.7
+        ]
+      },
+      "err": {
+        "cx": -3.9,
+        "cy": -2.1,
+        "h": -1.6
+      },
+      "err_px": {
+        "cx": -28.1,
+        "cy": -18.9,
+        "h": -14.4
+      },
+      "size_err_h_pct": -8.4
+    },
+    {
+      "shot": "S1",
+      "file": 31,
+      "id": "main",
+      "ref": {
+        "cx": 60,
+        "cy": 75,
+        "w": null,
+        "h": 18
+      },
+      "ours": {
+        "cx": 58.3,
+        "cy": 73.7,
+        "h": 18.2,
+        "w": null,
+        "feet": [
+          58.1,
+          82.8
+        ]
+      },
+      "err": {
+        "cx": -1.7,
+        "cy": -1.3,
+        "h": 0.2
+      },
+      "err_px": {
+        "cx": -12.2,
+        "cy": -11.7,
+        "h": 1.8
+      },
+      "size_err_h_pct": 1.1
+    },
+    {
+      "shot": "S1",
+      "file": 39,
+      "id": "bear1",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": null,
+        "h": 28
+      },
+      "ours": {
+        "cx": 55.7,
+        "cy": 27.7,
+        "w": 30.3,
+        "h": 28.2,
+        "feet": [
+          55.7,
+          39.9
+        ]
+      },
+      "err": {
+        "h": 0.2
+      },
+      "err_px": {
+        "h": 1.8
+      },
+      "size_err_h_pct": 0.7
+    },
+    {
+      "shot": "S2",
+      "file": 75,
+      "id": "main",
+      "ref": {
+        "cx": 56,
+        "cy": 60,
+        "w": null,
+        "h": 17
+      },
+      "ours": {
+        "cx": 51.7,
+        "cy": 59.9,
+        "h": 18.8,
+        "w": null,
+        "feet": [
+          51.7,
+          69.3
+        ]
+      },
+      "err": {
+        "cx": -4.3,
+        "cy": -0.1,
+        "h": 1.8
+      },
+      "err_px": {
+        "cx": -31,
+        "cy": -0.9,
+        "h": 16.2
+      },
+      "size_err_h_pct": 10.6
+    },
+    {
+      "shot": "S4",
+      "file": 221,
+      "id": "redcamp",
+      "ref": {
+        "cx": 16,
+        "cy": 73,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 44.5,
+        "cy": 71.8,
+        "w": 87.8,
+        "h": 53.2
+      },
+      "err": {
+        "cx": 28.5,
+        "cy": -1.2
+      },
+      "err_px": {
+        "cx": 205.2,
+        "cy": -10.8
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S4",
+      "file": 221,
+      "id": "bear1",
+      "ref": {
+        "cx": 50,
+        "cy": 22,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 50.2,
+        "cy": 16.6,
+        "w": 12,
+        "h": 20.5,
+        "feet": [
+          50,
+          23.2
+        ]
+      },
+      "err": {
+        "cx": 0.2,
+        "cy": -5.4
+      },
+      "err_px": {
+        "cx": 1.4,
+        "cy": -48.6
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S4",
+      "file": 221,
+      "id": "rack",
+      "ref": {
+        "cx": 14,
+        "cy": 58,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 17.3,
+        "cy": 53.7
+      },
+      "err": {
+        "cx": 3.3,
+        "cy": -4.3
+      },
+      "err_px": {
+        "cx": 23.8,
+        "cy": -38.7
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S4",
+      "file": 221,
+      "id": "fire",
+      "ref": {
+        "cx": 17,
+        "cy": 75,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 20.7,
+        "cy": 70.2
+      },
+      "err": {
+        "cx": 3.7,
+        "cy": -4.8
+      },
+      "err_px": {
+        "cx": 26.6,
+        "cy": -43.2
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S4",
+      "file": 240,
+      "id": "bear1",
+      "ref": {
+        "cx": 50,
+        "cy": 22,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 48.5,
+        "cy": 19.8,
+        "w": 13.8,
+        "h": 21.6,
+        "feet": [
+          48.7,
+          26.5
+        ]
+      },
+      "err": {
+        "cx": -1.5,
+        "cy": -2.2
+      },
+      "err_px": {
+        "cx": -10.8,
+        "cy": -19.8
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S4",
+      "file": 240,
+      "id": "main",
+      "ref": {
+        "cx": 28,
+        "cy": 72,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 29.9,
+        "cy": 58.2,
+        "h": 8,
+        "w": null,
+        "feet": [
+          30.5,
+          62.1
+        ]
+      },
+      "err": {
+        "cx": 1.9,
+        "cy": -13.8
+      },
+      "err_px": {
+        "cx": 13.7,
+        "cy": -124.2
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S5",
+      "file": 286,
+      "id": "main",
+      "ref": {
+        "cx": 48,
+        "cy": 70,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 44.2,
+        "cy": 60.8,
+        "h": 13.3,
+        "w": null,
+        "feet": [
+          44.4,
+          67.4
+        ]
+      },
+      "err": {
+        "cx": -3.8,
+        "cy": -9.2
+      },
+      "err_px": {
+        "cx": -27.4,
+        "cy": -82.8
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S5",
+      "file": 286,
+      "id": "bear1",
+      "ref": {
+        "cx": 24,
+        "cy": 22,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 38.7,
+        "cy": 10.1,
+        "w": 15.8,
+        "h": 23.7,
+        "feet": [
+          39.2,
+          18.3
+        ]
+      },
+      "err": {
+        "cx": 14.7,
+        "cy": -11.9
+      },
+      "err_px": {
+        "cx": 105.8,
+        "cy": -107.1
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S7",
+      "file": 420,
+      "id": "bear1",
+      "ref": {
+        "cx": 30,
+        "cy": 40,
+        "w": 27,
+        "h": 30
+      },
+      "ours": {
+        "cx": 24.6,
+        "cy": 34.6,
+        "w": 27.5,
+        "h": 34.1,
+        "feet": [
+          25.5,
+          47.3
+        ]
+      },
+      "err": {
+        "cx": -5.4,
+        "cy": -5.4,
+        "w": 0.5,
+        "h": 4.1
+      },
+      "err_px": {
+        "cx": -38.9,
+        "cy": -48.6,
+        "w": 3.6,
+        "h": 36.9
+      },
+      "size_err_h_pct": 13.7
+    },
+    {
+      "shot": "S7",
+      "file": 420,
+      "id": "h1",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": 11,
+        "h": 14
+      },
+      "ours": {
+        "cx": 41.2,
+        "cy": 68.2,
+        "h": 13.6,
+        "w": null,
+        "feet": [
+          41.4,
+          74.9
+        ]
+      },
+      "err": {
+        "h": -0.4
+      },
+      "err_px": {
+        "h": -3.6
+      },
+      "size_err_h_pct": -2.9
+    },
+    {
+      "shot": "S6",
+      "file": 366,
+      "id": "bluecamp",
+      "ref": {
+        "cx": 48,
+        "cy": 61,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 50,
+        "cy": 62.2,
+        "w": 100.8,
+        "h": 53
+      },
+      "err": {
+        "cx": 2,
+        "cy": 1.2
+      },
+      "err_px": {
+        "cx": 14.4,
+        "cy": 10.8
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S6",
+      "file": 366,
+      "id": "bear1",
+      "ref": {
+        "cx": 16,
+        "cy": 26,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 17.2,
+        "cy": 25.9,
+        "w": 15.2,
+        "h": 12.1,
+        "feet": [
+          17.5,
+          30
+        ]
+      },
+      "err": {
+        "cx": 1.2,
+        "cy": -0.1
+      },
+      "err_px": {
+        "cx": 8.6,
+        "cy": -0.9
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S7",
+      "file": 406,
+      "id": "bear1",
+      "ref": {
+        "cx": 30,
+        "cy": 43,
+        "w": 27,
+        "h": 25
+      },
+      "ours": {
+        "cx": 25.1,
+        "cy": 39.7,
+        "w": 25.8,
+        "h": 24,
+        "feet": [
+          25.5,
+          47.3
+        ]
+      },
+      "err": {
+        "cx": -4.9,
+        "cy": -3.3,
+        "w": -1.2,
+        "h": -1
+      },
+      "err_px": {
+        "cx": -35.3,
+        "cy": -29.7,
+        "w": -8.6,
+        "h": -9
+      },
+      "size_err_h_pct": -4
+    },
+    {
+      "shot": "S7",
+      "file": 406,
+      "id": "main",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": 14,
+        "h": 17
+      },
+      "ours": {
+        "cx": 50,
+        "cy": 61.2,
+        "h": 16.3,
+        "w": null,
+        "feet": [
+          50,
+          69.4
+        ]
+      },
+      "err": {
+        "h": -0.7
+      },
+      "err_px": {
+        "h": -6.3
+      },
+      "size_err_h_pct": -4.1
+    },
+    {
+      "shot": "S7",
+      "file": 406,
+      "id": "h1",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": 11,
+        "h": 14
+      },
+      "ours": {
+        "cx": 41.2,
+        "cy": 68.2,
+        "h": 13.6,
+        "w": null,
+        "feet": [
+          41.4,
+          74.9
+        ]
+      },
+      "err": {
+        "h": -0.4
+      },
+      "err_px": {
+        "h": -3.6
+      },
+      "size_err_h_pct": -2.9
+    },
+    {
+      "shot": "S9",
+      "file": 511,
+      "id": "bear2",
+      "ref": {
+        "cx": 60,
+        "cy": 46,
+        "w": 30,
+        "h": 16
+      },
+      "ours": {
+        "cx": 63.1,
+        "cy": 41.6,
+        "w": 29.9,
+        "h": 16.7,
+        "feet": [
+          62.4,
+          46.3
+        ]
+      },
+      "err": {
+        "cx": 3.1,
+        "cy": -4.4,
+        "w": -0.1,
+        "h": 0.7
+      },
+      "err_px": {
+        "cx": 22.3,
+        "cy": -39.6,
+        "w": -0.7,
+        "h": 6.3
+      },
+      "size_err_h_pct": 4.4
+    },
+    {
+      "shot": "S10",
+      "file": 593,
+      "id": "furnace",
+      "ref": {
+        "cx": 31,
+        "cy": 82,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 34.1,
+        "cy": 79.3
+      },
+      "err": {
+        "cx": 3.1,
+        "cy": -2.7
+      },
+      "err_px": {
+        "cx": 22.3,
+        "cy": -24.3
+      },
+      "size_err_h_pct": null
+    },
+    {
+      "shot": "S12",
+      "file": 737,
+      "id": "bear2",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": 24,
+        "h": 28
+      },
+      "ours": {
+        "cx": 78.2,
+        "cy": 39.8,
+        "w": 24.6,
+        "h": 17.2,
+        "feet": [
+          77.7,
+          44.6
+        ]
+      },
+      "err": {
+        "w": 0.6,
+        "h": -10.8
+      },
+      "err_px": {
+        "w": 4.3,
+        "h": -97.2
+      },
+      "size_err_h_pct": -38.6
+    },
+    {
+      "shot": "S12",
+      "file": 751,
+      "id": "bear2",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": 24,
+        "h": 28
+      },
+      "ours": {
+        "cx": 66.3,
+        "cy": 40.7,
+        "w": 24.2,
+        "h": 27,
+        "feet": [
+          65.7,
+          49.6
+        ]
+      },
+      "err": {
+        "w": 0.2,
+        "h": -1
+      },
+      "err_px": {
+        "w": 1.4,
+        "h": -9
+      },
+      "size_err_h_pct": -3.6
+    },
+    {
+      "shot": "S12",
+      "file": 737,
+      "id": "bluecamp",
+      "ref": {
+        "cx": null,
+        "cy": null,
+        "w": null,
+        "h": null
+      },
+      "ours": {
+        "cx": 56.7,
+        "cy": 73.5,
+        "w": 89.5,
+        "h": 31.6
+      },
+      "err": {},
+      "err_px": {},
+      "size_err_h_pct": null
+    }
+  ],
+  "paths": [
+    {
+      "shot": "S1",
+      "id": "bear1",
+      "file": 1,
+      "dx": 1.3,
+      "dy": -1.8
+    },
+    {
+      "shot": "S1",
+      "id": "main",
+      "file": 1,
+      "dx": -0.4,
+      "dy": 1.5
+    },
+    {
+      "shot": "S1",
+      "id": "bear1",
+      "file": 31,
+      "dx": -3.9,
+      "dy": -2.1
+    },
+    {
+      "shot": "S1",
+      "id": "main",
+      "file": 31,
+      "dx": -1.7,
+      "dy": -1.3
+    },
+    {
+      "shot": "S4",
+      "id": "redcamp",
+      "file": 221,
+      "dx": 28.5,
+      "dy": -1.2
+    },
+    {
+      "shot": "S4",
+      "id": "bear1",
+      "file": 221,
+      "dx": 0.2,
+      "dy": -5.4
+    },
+    {
+      "shot": "S4",
+      "id": "rack",
+      "file": 221,
+      "dx": 3.3,
+      "dy": -4.3
+    },
+    {
+      "shot": "S4",
+      "id": "fire",
+      "file": 221,
+      "dx": 3.7,
+      "dy": -4.8
+    },
+    {
+      "shot": "S4",
+      "id": "bear1",
+      "file": 240,
+      "dx": -1.5,
+      "dy": -2.2
+    },
+    {
+      "shot": "S4",
+      "id": "main",
+      "file": 240,
+      "dx": 1.9,
+      "dy": -13.8
+    },
+    {
+      "shot": "S7",
+      "id": "bear1",
+      "file": 420,
+      "dx": -5.4,
+      "dy": -5.4
+    },
+    {
+      "shot": "S7",
+      "id": "bear1",
+      "file": 406,
+      "dx": -4.9,
+      "dy": -3.3
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "layout_rms_px": 22.2,
+      "size_err_h_pct_rms": 4.9
+    },
+    {
+      "id": "S2",
+      "layout_rms_px": 31,
+      "size_err_h_pct_rms": 10.6
+    },
+    {
+      "id": "S4",
+      "layout_rms_px": 104.4,
+      "size_err_h_pct_rms": null
+    },
+    {
+      "id": "S5",
+      "layout_rms_px": 123,
+      "size_err_h_pct_rms": null
+    },
+    {
+      "id": "S7",
+      "layout_rms_px": 54.8,
+      "size_err_h_pct_rms": 6.9
+    },
+    {
+      "id": "S6",
+      "layout_rms_px": 14.1,
+      "size_err_h_pct_rms": null
+    },
+    {
+      "id": "S9",
+      "layout_rms_px": 45.4,
+      "size_err_h_pct_rms": 4.4
+    },
+    {
+      "id": "S10",
+      "layout_rms_px": 33,
+      "size_err_h_pct_rms": null
+    },
+    {
+      "id": "S12",
+      "layout_rms_px": null,
+      "size_err_h_pct_rms": 27.4
+    }
+  ],
+  "source": "projection after the framing, size, and rear-pose pass",
+  "commit": "pending"
+}

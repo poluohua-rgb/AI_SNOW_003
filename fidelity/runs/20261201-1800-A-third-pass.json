@@ -1,0 +1,515 @@
+{
+ "workstream": "A",
+ "commit_base": "72a6678",
+ "note": "Third pass: bear and recruit proportions, saturated hearth glow with radiating logs, character texture detail (fur locks, larger rimmed scales, parka seams, tufted trim, faces, rifles), cabin detail (taller town houses, chimneys, eave/ridge snow, framed windows, corner timbers). Before = f91488f head; bear_scales_check before from committed textures.",
+ "materials_before": {
+  "snow": {
+   "score": 0.506,
+   "dE": 3.12,
+   "sd_ratio": [
+    0.85,
+    0.7,
+    0.45
+   ],
+   "spec_db": 4.97,
+   "orient": 0.205
+  },
+  "dirt": {
+   "score": 0.737,
+   "dE": 0.5,
+   "sd_ratio": [
+    0.92,
+    0.63,
+    0.52
+   ],
+   "spec_db": 1.82,
+   "orient": 0.126
+  },
+  "fence_bark": {
+   "score": 0.819,
+   "dE": 0.44,
+   "sd_ratio": [
+    0.84,
+    0.8,
+    0.92
+   ],
+   "spec_db": 1.54,
+   "orient": 0.193
+  },
+  "fence_band": {
+   "score": 0.655,
+   "dE": 0.19,
+   "sd_ratio": [
+    0.79,
+    0.66,
+    0.29
+   ],
+   "spec_db": 2.14,
+   "orient": 0.091
+  },
+  "roof_blue": {
+   "score": 0.75,
+   "dE": 2.62,
+   "sd_ratio": [
+    1.0,
+    0.76,
+    0.85
+   ],
+   "spec_db": 1.31,
+   "orient": 0.307
+  },
+  "roof_gold": {
+   "score": 0.765,
+   "dE": 0.66,
+   "sd_ratio": [
+    1.0,
+    1.32,
+    0.86
+   ],
+   "spec_db": 2.19,
+   "orient": 0.301
+  },
+  "charred": {
+   "score": 0.662,
+   "dE": 0.44,
+   "sd_ratio": [
+    0.99,
+    1.08,
+    0.71
+   ],
+   "spec_db": 5.87,
+   "orient": 0.126
+  },
+  "furnace": {
+   "score": 0.553,
+   "dE": 1.55,
+   "sd_ratio": [
+    1.09,
+    1.31,
+    1.71
+   ],
+   "spec_db": 10.1,
+   "orient": 0.203
+  },
+  "tower_wood": {
+   "score": 0.637,
+   "dE": 1.1,
+   "sd_ratio": [
+    0.84,
+    1.16,
+    0.36
+   ],
+   "spec_db": 2.28,
+   "orient": 0.316
+  },
+  "town_wall": {
+   "score": 0.697,
+   "dE": 0.88,
+   "sd_ratio": [
+    0.89,
+    0.99,
+    0.71
+   ],
+   "spec_db": 3.76,
+   "orient": 0.267
+  },
+  "town_roof": {
+   "score": 0.845,
+   "dE": 0.43,
+   "sd_ratio": [
+    1.0,
+    0.78,
+    0.92
+   ],
+   "spec_db": 1.5,
+   "orient": 0.167
+  },
+  "trees": {
+   "score": 0.479,
+   "dE": 2.37,
+   "sd_ratio": [
+    0.9,
+    0.67,
+    0.45
+   ],
+   "spec_db": 23.58,
+   "orient": 0.218
+  },
+  "bear_white": {
+   "score": 0.689,
+   "dE": 0.52,
+   "sd_ratio": [
+    1.06,
+    0.7,
+    0.8
+   ],
+   "spec_db": 4.62,
+   "orient": 0.119
+  },
+  "bear_scales": {
+   "score": 0.668,
+   "dE": 1.29,
+   "sd_ratio": [
+    0.95,
+    1.05,
+    0.85
+   ],
+   "spec_db": 7.55,
+   "orient": 0.073
+  },
+  "parka": {
+   "score": 0.499,
+   "dE": 1.07,
+   "sd_ratio": [
+    1.32,
+    0.84,
+    0.46
+   ],
+   "spec_db": 7.69,
+   "orient": 0.305
+  },
+  "meat": {
+   "score": 0.596,
+   "dE": 1.09,
+   "sd_ratio": [
+    0.53,
+    0.57,
+    0.34
+   ],
+   "spec_db": 2.85,
+   "orient": 0.034
+  },
+  "sticks": {
+   "score": 0.668,
+   "dE": 0.41,
+   "sd_ratio": [
+    0.67,
+    0.92,
+    0.46
+   ],
+   "spec_db": 3.65,
+   "orient": 0.075
+  },
+  "fence_band_red": {
+   "score": 0.599,
+   "dE": 0.39,
+   "sd_ratio": [
+    0.79,
+    0.31,
+    0.47
+   ],
+   "spec_db": null,
+   "orient": 0.163
+  },
+  "fence_orange": {
+   "score": 0.667,
+   "dE": 0.65,
+   "sd_ratio": [
+    0.58,
+    0.86,
+    0.33
+   ],
+   "spec_db": null,
+   "orient": 0.065
+  },
+  "furnace_base": {
+   "score": 0.357,
+   "dE": 4.66,
+   "sd_ratio": [
+    0.62,
+    0.49,
+    0.28
+   ],
+   "spec_db": 8.73,
+   "orient": 0.105
+  },
+  "parka_check": {
+   "score": 0.393,
+   "dE": 3.76,
+   "sd_ratio": [
+    0.63,
+    0.57,
+    0.4
+   ],
+   "spec_db": 7.35,
+   "orient": 0.123
+  },
+  "furnace_check": {
+   "score": 0.584,
+   "dE": 9.13,
+   "sd_ratio": [
+    0.8,
+    1.23,
+    0.54
+   ],
+   "spec_db": 0.65,
+   "orient": 0.143
+  },
+  "bear_scales_check": {
+   "score": 0.379,
+   "dE": 15.27,
+   "sd_ratio": [
+    0.91,
+    0.49,
+    0.72
+   ],
+   "spec_db": 4.39,
+   "orient": 0.207
+  }
+ },
+ "materials": {
+  "snow": {
+   "score": 0.509,
+   "dE": 3.12,
+   "sd_ratio": [
+    0.85,
+    0.7,
+    0.46
+   ],
+   "spec_db": 4.92,
+   "orient": 0.203
+  },
+  "dirt": {
+   "score": 0.74,
+   "dE": 0.49,
+   "sd_ratio": [
+    0.92,
+    0.63,
+    0.52
+   ],
+   "spec_db": 1.74,
+   "orient": 0.125
+  },
+  "fence_bark": {
+   "score": 0.819,
+   "dE": 0.45,
+   "sd_ratio": [
+    0.84,
+    0.8,
+    0.92
+   ],
+   "spec_db": 1.54,
+   "orient": 0.193
+  },
+  "fence_band": {
+   "score": 0.655,
+   "dE": 0.19,
+   "sd_ratio": [
+    0.79,
+    0.65,
+    0.29
+   ],
+   "spec_db": 2.14,
+   "orient": 0.091
+  },
+  "roof_blue": {
+   "score": 0.75,
+   "dE": 2.63,
+   "sd_ratio": [
+    1.0,
+    0.76,
+    0.85
+   ],
+   "spec_db": 1.31,
+   "orient": 0.308
+  },
+  "roof_gold": {
+   "score": 0.765,
+   "dE": 0.68,
+   "sd_ratio": [
+    1.0,
+    1.32,
+    0.86
+   ],
+   "spec_db": 2.18,
+   "orient": 0.301
+  },
+  "charred": {
+   "score": 0.662,
+   "dE": 0.44,
+   "sd_ratio": [
+    0.99,
+    1.08,
+    0.71
+   ],
+   "spec_db": 5.86,
+   "orient": 0.128
+  },
+  "furnace": {
+   "score": 0.55,
+   "dE": 1.54,
+   "sd_ratio": [
+    1.09,
+    1.34,
+    1.72
+   ],
+   "spec_db": 10.1,
+   "orient": 0.204
+  },
+  "tower_wood": {
+   "score": 0.637,
+   "dE": 1.1,
+   "sd_ratio": [
+    0.84,
+    1.16,
+    0.36
+   ],
+   "spec_db": 2.28,
+   "orient": 0.317
+  },
+  "town_wall": {
+   "score": 0.697,
+   "dE": 0.88,
+   "sd_ratio": [
+    0.89,
+    0.99,
+    0.71
+   ],
+   "spec_db": 3.76,
+   "orient": 0.267
+  },
+  "town_roof": {
+   "score": 0.85,
+   "dE": 0.69,
+   "sd_ratio": [
+    0.99,
+    0.82,
+    0.92
+   ],
+   "spec_db": 1.38,
+   "orient": 0.158
+  },
+  "trees": {
+   "score": 0.479,
+   "dE": 2.36,
+   "sd_ratio": [
+    0.9,
+    0.67,
+    0.45
+   ],
+   "spec_db": 23.62,
+   "orient": 0.219
+  },
+  "bear_white": {
+   "score": 0.681,
+   "dE": 0.43,
+   "sd_ratio": [
+    1.05,
+    0.76,
+    0.92
+   ],
+   "spec_db": 5.33,
+   "orient": 0.15
+  },
+  "bear_scales": {
+   "score": 0.688,
+   "dE": 1.39,
+   "sd_ratio": [
+    0.81,
+    1.03,
+    0.86
+   ],
+   "spec_db": 5.15,
+   "orient": 0.064
+  },
+  "parka": {
+   "score": 0.505,
+   "dE": 1.02,
+   "sd_ratio": [
+    1.32,
+    0.86,
+    0.47
+   ],
+   "spec_db": 7.73,
+   "orient": 0.306
+  },
+  "meat": {
+   "score": 0.595,
+   "dE": 1.09,
+   "sd_ratio": [
+    0.53,
+    0.58,
+    0.34
+   ],
+   "spec_db": 2.85,
+   "orient": 0.035
+  },
+  "sticks": {
+   "score": 0.668,
+   "dE": 0.41,
+   "sd_ratio": [
+    0.67,
+    0.92,
+    0.46
+   ],
+   "spec_db": 3.65,
+   "orient": 0.075
+  },
+  "fence_band_red": {
+   "score": 0.599,
+   "dE": 0.39,
+   "sd_ratio": [
+    0.79,
+    0.31,
+    0.47
+   ],
+   "spec_db": null,
+   "orient": 0.163
+  },
+  "fence_orange": {
+   "score": 0.667,
+   "dE": 0.65,
+   "sd_ratio": [
+    0.58,
+    0.86,
+    0.33
+   ],
+   "spec_db": null,
+   "orient": 0.065
+  },
+  "furnace_base": {
+   "score": 0.414,
+   "dE": 2.12,
+   "sd_ratio": [
+    0.53,
+    0.55,
+    0.19
+   ],
+   "spec_db": 11.55,
+   "orient": 0.133
+  },
+  "parka_check": {
+   "score": 0.391,
+   "dE": 3.76,
+   "sd_ratio": [
+    0.63,
+    0.57,
+    0.4
+   ],
+   "spec_db": 7.23,
+   "orient": 0.132
+  },
+  "furnace_check": {
+   "score": 0.582,
+   "dE": 9.16,
+   "sd_ratio": [
+    0.8,
+    1.22,
+    0.54
+   ],
+   "spec_db": 0.65,
+   "orient": 0.147
+  },
+  "bear_scales_check": {
+   "score": 0.448,
+   "dE": 16.16,
+   "sd_ratio": [
+    0.75,
+    0.46,
+    0.65
+   ],
+   "spec_db": 1.77,
+   "orient": 0.191
+  }
+ }
+}

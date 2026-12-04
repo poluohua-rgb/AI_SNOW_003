@@ -1,0 +1,1047 @@
+{
+ "_doc": "Texture set for src/assets. Every entry is original procedural art (source: procedural). The optional \"crops\" source (reference-derived art) is disabled until the user confirms rights to the in-game art.",
+ "sources": {
+  "procedural": true,
+  "crops": false
+ },
+ "textures": {
+  "band": {
+   "file": "band.webp",
+   "size": [
+    256,
+    128
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:band",
+   "use": "painted fence band; band is white (tint with the material colour), band_<camp> are painted; u around, v across"
+  },
+  "band_blue": {
+   "file": "band_blue.webp",
+   "size": [
+    256,
+    128
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:band_blue",
+   "use": "painted fence band; band is white (tint with the material colour), band_<camp> are painted; u around, v across"
+  },
+  "band_orange": {
+   "file": "band_orange.webp",
+   "size": [
+    256,
+    128
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:band_orange",
+   "use": "painted fence band; band is white (tint with the material colour), band_<camp> are painted; u around, v across"
+  },
+  "band_red": {
+   "file": "band_red.webp",
+   "size": [
+    256,
+    128
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:band_red",
+   "use": "painted fence band; band is white (tint with the material colour), band_<camp> are painted; u around, v across"
+  },
+  "bark": {
+   "file": "bark.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bark",
+   "use": "fence posts and logs: u around the log, v along it"
+  },
+  "bark_n": {
+   "file": "bark_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bark_n",
+   "use": "fence posts and logs: u around the log, v along it"
+  },
+  "bear_belly": {
+   "file": "bear_belly.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bear_belly",
+   "use": "armoured bear snout, chest and belly: smooth cool-grey fur"
+  },
+  "bear_fur": {
+   "file": "bear_fur.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bear_fur",
+   "use": "white bear body: u around, v along the body (sphere / capsule UVs)"
+  },
+  "bear_fur_n": {
+   "file": "bear_fur_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bear_fur_n",
+   "use": "white bear body: u around, v along the body (sphere / capsule UVs)"
+  },
+  "bear_scales": {
+   "file": "bear_scales.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bear_scales",
+   "use": "armoured bear back and flanks: overlapping pangolin scales; v runs head (0) to tail (1)"
+  },
+  "bear_scales_n": {
+   "file": "bear_scales_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:bear_scales_n",
+   "use": "armoured bear back and flanks: overlapping pangolin scales; v runs head (0) to tail (1)"
+  },
+  "charred": {
+   "file": "charred.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:charred",
+   "use": "burnt fence spikes"
+  },
+  "charred_e": {
+   "file": "charred_e.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "emissive",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:charred_e",
+   "use": "burnt fence spikes"
+  },
+  "charred_n": {
+   "file": "charred_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:charred_n",
+   "use": "burnt fence spikes"
+  },
+  "dark_iron": {
+   "file": "dark_iron.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:dark_iron",
+   "use": "furnace T2 dome and T3 tower: obsidian gunmetal with straps"
+  },
+  "dark_iron_n": {
+   "file": "dark_iron_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:dark_iron_n",
+   "use": "furnace T2 dome and T3 tower: obsidian gunmetal with straps"
+  },
+  "dirt_patch": {
+   "file": "dirt_patch.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "clamp",
+   "colorSpace": "srgb",
+   "alpha": true,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:dirt_patch",
+   "use": "thawed ground disc; alpha is the snow edge"
+  },
+  "dirt_patch_n": {
+   "file": "dirt_patch_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "clamp",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:dirt_patch_n",
+   "use": "thawed ground disc; alpha is the snow edge"
+  },
+  "endgrain": {
+   "file": "endgrain.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "clamp",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:endgrain",
+   "use": "log end caps (CylinderGeometry cap UVs, centre at 0.5, 0.5)"
+  },
+  "endgrain_n": {
+   "file": "endgrain_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "normal",
+   "wrap": "clamp",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:endgrain_n",
+   "use": "log end caps (CylinderGeometry cap UVs, centre at 0.5, 0.5)"
+  },
+  "face": {
+   "file": "face.webp",
+   "size": [
+    512,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "clamp",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:face",
+   "use": "head sphere equirect map; face_beard adds brows + moustache"
+  },
+  "face_beard": {
+   "file": "face_beard.webp",
+   "size": [
+    512,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "clamp",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:face_beard",
+   "use": "head sphere equirect map; face_beard adds brows + moustache"
+  },
+  "fur_trim": {
+   "file": "fur_trim.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:fur_trim",
+   "use": "hood rim, cuffs, hem, beard: fluffy cream fur"
+  },
+  "fur_trim_n": {
+   "file": "fur_trim_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:fur_trim_n",
+   "use": "hood rim, cuffs, hem, beard: fluffy cream fur"
+  },
+  "ice": {
+   "file": "ice.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:ice",
+   "use": "ice ball / frost crust: pale blue with cracks"
+  },
+  "ice_n": {
+   "file": "ice_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:ice_n",
+   "use": "ice ball / frost crust: pale blue with cracks"
+  },
+  "knit": {
+   "file": "knit.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:knit",
+   "use": "recruit knit cap: cerulean rib knit (u around, v up), 16 ribs per repeat"
+  },
+  "knit_n": {
+   "file": "knit_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:knit_n",
+   "use": "recruit knit cap: cerulean rib knit (u around, v up), 16 ribs per repeat"
+  },
+  "leather": {
+   "file": "leather.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:leather",
+   "use": "survivor harness straps, belt and pouches: worn brown leather with stitched edges (u along the strap)"
+  },
+  "leather_n": {
+   "file": "leather_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:leather_n",
+   "use": "survivor harness straps, belt and pouches: worn brown leather with stitched edges (u along the strap)"
+  },
+  "logwall": {
+   "file": "logwall.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:logwall",
+   "use": "cabin and tower walls: horizontal logs, u along the wall"
+  },
+  "logwall_n": {
+   "file": "logwall_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:logwall_n",
+   "use": "cabin and tower walls: horizontal logs, u along the wall"
+  },
+  "meat": {
+   "file": "meat.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:meat",
+   "use": "meat chunks: marbled pink steak"
+  },
+  "metal": {
+   "file": "metal.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:metal",
+   "use": "furnace T1 cast iron: vertical plates, two riveted bands"
+  },
+  "metal_n": {
+   "file": "metal_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:metal_n",
+   "use": "furnace T1 cast iron: vertical plates, two riveted bands"
+  },
+  "molten": {
+   "file": "molten.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "emissive",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:molten",
+   "use": "furnace vent / lava (emissive)"
+  },
+  "parka_chief": {
+   "file": "parka_chief.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_chief",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_chief_n": {
+   "file": "parka_chief_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_chief_n",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_chief_sleeve": {
+   "file": "parka_chief_sleeve.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_chief_sleeve",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_end": {
+   "file": "parka_end.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_end",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_end_n": {
+   "file": "parka_end_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_end_n",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_orange": {
+   "file": "parka_orange.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_orange",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_orange_n": {
+   "file": "parka_orange_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_orange_n",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_recruit": {
+   "file": "parka_recruit.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_recruit",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_recruit_n": {
+   "file": "parka_recruit_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_recruit_n",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_red": {
+   "file": "parka_red.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_red",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_red_n": {
+   "file": "parka_red_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_red_n",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "parka_red_sleeve": {
+   "file": "parka_red_sleeve.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:parka_red_sleeve",
+   "use": "parka torso per variant (u around, front at u = 0; v up); _sleeve = the same cloth without the harness"
+  },
+  "pine": {
+   "file": "pine.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:pine",
+   "use": "pine tiers (ConeGeometry UVs: u around, v up the slant)"
+  },
+  "planks": {
+   "file": "planks.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:planks",
+   "use": "watchtower, rack and sled timber: boards along v, u across"
+  },
+  "planks_n": {
+   "file": "planks_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:planks_n",
+   "use": "watchtower, rack and sled timber: boards along v, u across"
+  },
+  "roof_blue": {
+   "file": "roof_blue.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_blue",
+   "use": "blue cabin and town roofs: u across the slope, v from eave to ridge"
+  },
+  "roof_blue_n": {
+   "file": "roof_blue_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_blue_n",
+   "use": "blue cabin and town roofs: u across the slope, v from eave to ridge"
+  },
+  "roof_gold": {
+   "file": "roof_gold.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_gold",
+   "use": "orange camp roofs (warm state): wooden shingles on a snowy deck, riveted trim; u across, v eave to ridge"
+  },
+  "roof_gold_n": {
+   "file": "roof_gold_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_gold_n",
+   "use": "orange camp roofs (warm state): wooden shingles on a snowy deck, riveted trim; u across, v eave to ridge"
+  },
+  "roof_town": {
+   "file": "roof_town.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_town",
+   "use": "town cabin roofs: roof_blue boards under heavier snow"
+  },
+  "roof_town_n": {
+   "file": "roof_town_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:roof_town_n",
+   "use": "town cabin roofs: roof_blue boards under heavier snow"
+  },
+  "snow": {
+   "file": "snow.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:snow",
+   "worldTile": 24,
+   "use": "ground plane, tiled"
+  },
+  "snow_n": {
+   "file": "snow_n.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:snow_n",
+   "worldTile": 24,
+   "use": "ground plane, tiled"
+  },
+  "split_wood": {
+   "file": "split_wood.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:split_wood",
+   "use": "flying sticks / planks from the bear burst: u across, v along"
+  },
+  "stake": {
+   "file": "stake.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stake",
+   "use": "orange camp stakes: pale sawn wood, u around, v along"
+  },
+  "stake_n": {
+   "file": "stake_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stake_n",
+   "use": "orange camp stakes: pale sawn wood, u around, v along"
+  },
+  "stone_blocks": {
+   "file": "stone_blocks.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stone_blocks",
+   "use": "town wall towers and gatehouse masonry, snow dusting on top edges"
+  },
+  "stone_blocks_n": {
+   "file": "stone_blocks_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stone_blocks_n",
+   "use": "town wall towers and gatehouse masonry, snow dusting on top edges"
+  },
+  "stones": {
+   "file": "stones.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stones",
+   "use": "campfire and furnace hearth stones"
+  },
+  "stones_n": {
+   "file": "stones_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:stones_n",
+   "use": "campfire and furnace hearth stones"
+  },
+  "timber": {
+   "file": "timber.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:timber",
+   "use": "carried plank stacks and rack logs: dark bark with lit ridges"
+  },
+  "timber_n": {
+   "file": "timber_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:timber_n",
+   "use": "carried plank stacks and rack logs: dark bark with lit ridges"
+  },
+  "tower_log": {
+   "file": "tower_log.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:tower_log",
+   "use": "watchtower logs: dark plum-brown bark, u around, v along"
+  },
+  "tower_log_n": {
+   "file": "tower_log_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:tower_log_n",
+   "use": "watchtower logs: dark plum-brown bark, u around, v along"
+  },
+  "trench": {
+   "file": "trench.webp",
+   "size": [
+    256,
+    256
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:trench",
+   "use": "end-card and loot-run snow trench, u across, v along"
+  },
+  "wall_banner": {
+   "file": "wall_banner.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "albedo",
+   "wrap": "repeat",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:wall_banner",
+   "use": "lower fortress wall: cobalt panels framed in dark stone"
+  },
+  "wall_banner_n": {
+   "file": "wall_banner_n.webp",
+   "size": [
+    512,
+    512
+   ],
+   "role": "normal",
+   "wrap": "repeat",
+   "colorSpace": "linear",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:wall_banner_n",
+   "use": "lower fortress wall: cobalt panels framed in dark stone"
+  },
+  "window": {
+   "file": "window.webp",
+   "size": [
+    128,
+    128
+   ],
+   "role": "emissive",
+   "wrap": "clamp",
+   "colorSpace": "srgb",
+   "alpha": false,
+   "source": "procedural",
+   "generator": "tools/assets/bake.py:window",
+   "use": "multi-pane window for the basic winMat; near-white panes so winMat.color sets the warmth"
+  }
+ }
+}
